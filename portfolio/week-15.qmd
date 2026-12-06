@@ -18,15 +18,7 @@ Mengintegrasikan person, character, objective, state, repertoire, language, resp
 
 ## Person, character, dan performance plan
 
-<<<<<<< HEAD
 **Performance:** rapat keputusan SOP Rak Transit, Jumat, 4 Desember 2026, pukul 10.00, ruang Kepala Perpustakaan, 25 menit.
-=======
-Halaman ini mencatat capstone perkuliahan Minggu 15 beserta feedback dan replay. Paket dan nilai [UAS](../lk/lk-UAS/index.qmd) dikumpulkan serta dicatat terpisah pada jadwal ujian. Jika bukti latihan dikembangkan untuk UAS, tunjukkan revisi dan tindak lanjutnya.
-
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
->>>>>>> 67e9eccc01f36e8a8c70dc42bdff5c5601086f4a
 
 | Person | Character | State awal | Yang perlu ia dapatkan |
 |---|---|---|---|
