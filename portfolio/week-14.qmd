@@ -1,25 +1,75 @@
 ---
 title: "AI-Mediated Communication Design"
 week: 14
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15"
 assessor_score: "—"
 description: "AI role, prompt, output, human revision, boundary, dan risk."
 categories: [AI, Ethics]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan dan data pada halaman ini adalah skenario simulasi.
+:::
+
 ## Kompetensi target
 
 Memilih dan membatasi peran AI sambil menjaga human competence, authority, dan relationship.
 
-## Evidence wajib
+## Communication design
 
-- Persons, characters, objective, dan state.
-- AI role, prompt/output, serta human revision.
-- Privacy/authority/risk review dan alasan tidak menggunakan lebih banyak AI.
+**Persons:** saya, Bu Rina (Kepala Perpustakaan), Pak Hendra.
+**Character:** mahasiswa yang menjalankan uji coba Rak Transit.
+**Objective:** mengirim rekap mingguan uji coba ke Bu Rina lewat WhatsApp yang singkat, akurat, dan tidak melebihkan hasil.
+**State:** Bu Rina berada di desire dan menunggu bukti tambahan sebelum memasukkan label ke SOP.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 14](../examples/week-14.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Matriks risiko lampu lalu lintas
 
-{{< include ../includes/evidence-template.md >}}
+| Tugas | Lampu | Alasan |
+|---|---|---|
+| Merapikan kalimat rekap | Hijau | Fakta tetap saya yang menentukan |
+| Menghitung rata-rata dari angka turus | Kuning | AI bisa salah hitung, jadi saya cek ulang dengan kalkulator |
+| Menyimpulkan "label efektif" | Merah | Itu keputusan Bu Rina, bukan saya dan bukan AI |
+| Menulis pesan atas nama Pak Hendra | Merah | Bukan wewenang saya |
+
+## Spesifikasi kopilot
+
+- **Peran AI:** editor bahasa, bukan analis.
+- **Input boleh:** angka turus tanpa nama staf atau nama mahasiswa.
+- **Input dilarang:** foto lembar turus yang ada tulisan nama, chat pribadi dengan Bu Rina.
+- **Batas output:** maksimal 80 kata, tanpa klaim sebab-akibat.
+
+## Prompt dan output
+
+**Prompt:** "Rapikan pesan WhatsApp ini untuk kepala perpustakaan. Maksimal 80 kata. Jangan menambah klaim yang tidak ada di draf. Draf: uji coba 4 kereta 26 November sampai 2 Desember, pertanyaan buku tidak ada di rak rata-rata 4,8 per hari, baseline 9, minggu itu ada UTS susulan jadi pengunjung mungkin beda, siap dibahas besok."
+
+**Output AI (dipotong):** "...Hasil ini menunjukkan label Rak Transit **berhasil menurunkan** pertanyaan hampir 50%..."
+
+## Human revision
+
+| Output AI | Revisi saya | Alasan |
+|---|---|---|
+| "berhasil menurunkan" | "pertanyaan tercatat turun" | Belum ada bukti sebab-akibat |
+| "hampir 50%" | angka 9 → 4,8 ditulis apa adanya | Persentase membuat hasil terdengar lebih pasti |
+| Kalimat soal UTS susulan hilang | Saya kembalikan | Itu batasan data yang penting untuk keputusan |
+| Salam "Yth. Ibu" yang kaku | "Selamat sore, Bu Rina" | Sesuai relasi yang sudah terbangun |
+
+Pesan final terkirim Kamis, 3 Desember 2026, pukul 11.30. Bu Rina membalas, "Terima kasih, catatan UTS-nya penting. Kita bahas besok jam 10."
+
+## Privacy, authority, dan alasan berhenti
+
+Saya berhenti memakai AI setelah perapian pertama. Revisi berikutnya menyangkut cara saya menyapa Bu Rina, dan itu soal relasi yang tidak diketahui AI. Lembar turus tidak pernah saya unggah karena ada paraf staf di atasnya.
+
+**Pernyataan transparansi:** AI dipakai sebagai editor pada satu pesan. Semua angka dan kesimpulan berasal dari saya. AI juga membantu menyusun skenario simulasi halaman ini.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Wewenang Bu Rina dan Pak Hendra dijaga |
+| Objective & State | 3 | Pesan akurat dan diterima |
+| Repertoire, Language & AI | 4 | Klaim berlebih dari AI ditolak dengan alasan |
+| Response & Adaptation | 3 | Batasan data dikembalikan ke pesan |
+| Agreement, Action & Relationship | 2 | Peran AI belum disampaikan ke Bu Rina |
+
+**Total: 15/20 — Kompeten.**

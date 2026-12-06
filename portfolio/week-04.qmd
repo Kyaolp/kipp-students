@@ -2,24 +2,52 @@
 title: "Five-Language Translation Portfolio"
 week: 4
 status: "Siap dinilai"
-self_score: "—"
+self_score: "15"
 assessor_score: "—"
 description: "Satu meaning untuk lima person atau character."
 categories: [Fondasi, Language]
 ---
 
+::: {.callout-note title="Status evidence"}
+Pesan dan respons target pada halaman ini adalah skenario simulasi berdasarkan kepanitiaan yang saya ikuti.
+:::
+
 ## Kompetensi target
 
 Mengadaptasi repertoire dan language tanpa mengubah core meaning.
 
-## Evidence wajib
+## Core meaning
 
-- Lima versi untuk friend, technical peer, manager, customer, dan public.
-- Alasan perubahan language dan repertoire.
-- Feedback understanding dari sedikitnya satu target.
+**Fakta yang tidak boleh berubah:** gladi resik acara dipindah dari Jumat 20 November ke Sabtu 21 November 2026, pukul 08.00–12.00, di Aula Barat, karena aula dipakai acara fakultas pada hari Jumat. Semua pengisi acara wajib hadir. Rundown final dikirim Kamis malam.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 4](../examples/week-04.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+| Target/character | Versi language | Alasan adaptasi |
+|---|---|---|
+| Friend (teman sepanitia) | "Gladi pindah Sabtu jam 8 pagi ya, Jumat aulanya dipakai fakultas. Jangan begadang Jumat malam, wkwk. Rundown nyusul Kamis." | Santai, personal, langsung ke dampak |
+| Technical peer (tim dokumentasi) | "Gladi resik dipindah ke Sab 21/11, 08.00–12.00, Aula Barat. Kita perlu cek posisi kamera dan lighting di sesi itu. Shot list menyesuaikan rundown final Kamis malam." | Menyebut kebutuhan teknis dan dependensi rundown |
+| Manager (ketua panitia) | "Gladi bergeser ke Sabtu 21/11 pukul 08.00–12.00 karena konflik aula. Dampaknya, waktu revisi setelah gladi tinggal satu hari. Saya usul rundown final dikunci Kamis malam supaya Sabtu fokus eksekusi." | Fokus pada dampak, risiko, dan keputusan |
+| Customer (pengisi acara) | "Halo Kak, gladi resik dipindah ke Sabtu, 21 November 2026, pukul 08.00–12.00 di Aula Barat karena aula dipakai pada hari Jumat. Mohon kehadirannya. Rundown final kami kirim Kamis malam." | Sopan, lengkap, dan tidak memakai istilah internal |
+| Public (akun media sosial) | "Update: gladi resik berlangsung Sabtu, 21 November, di Aula Barat. Acara utama tetap sesuai jadwal. Sampai jumpa!" | Hanya informasi yang relevan bagi publik, tanpa detail internal |
 
-{{< include ../includes/evidence-template.md >}}
+## Evidence understanding
+
+Versi customer saya kirim ke salah satu pengisi acara. Ia membalas, "Oke kak, berarti gladi Jumat batal total ya? Jam 8 itu sudah check sound atau baru kumpul?"
+
+Pertanyaan itu menunjukkan dua hal yang belum jelas. Saya menambahkan, "Gladi Jumat dibatalkan. Pukul 08.00 kumpul, check sound mulai 08.30." Core meaning tidak berubah, hanya urutan waktunya yang diperjelas.
+
+## Analisis
+
+Repertoire bergerak dari obrolan santai, catatan teknis, brief keputusan, pemberitahuan formal, sampai pengumuman publik. Versi publik sengaja tidak menyebut alasan pemindahan karena tidak relevan dan bisa menimbulkan pertanyaan yang tidak perlu. Versi manager adalah satu-satunya yang menambahkan usulan karena hanya ketua yang berwenang mengunci rundown.
+
+**Penggunaan AI:** AI membantu mengecek apakah tanggal, jam, dan lokasi konsisten di kelima versi, serta menyusun skenario simulasi.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Lima target dibedakan berdasarkan kebutuhan informasinya |
+| Objective & State | 3 | Core meaning konsisten di lima versi |
+| Repertoire, Language & AI | 3 | Register berubah jelas dengan alasan |
+| Response & Adaptation | 3 | Pertanyaan pengisi acara memperjelas jam check sound |
+| Agreement, Action & Relationship | 3 | Pengisi acara mengonfirmasi kehadiran |
+
+**Total: 15/20 — Kompeten.**

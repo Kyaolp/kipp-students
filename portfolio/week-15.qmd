@@ -1,25 +1,73 @@
 ---
 title: "Capstone Performance Portfolio"
 week: 15
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
 description: "Integrated person-centered communication performance."
 categories: [Assessment, Capstone]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan dan data pada halaman ini adalah skenario simulasi.
+:::
+
 ## Kompetensi target
 
 Mengintegrasikan person, character, objective, state, repertoire, language, response, agreement, action, relationship, dan AI judgment.
 
-## Evidence wajib
+## Person, character, dan performance plan
 
-- Person/character/state map dan performance plan.
-- Rekaman/transcript, observer feedback, serta decisive adaptation.
-- Agreement/action atau specific disagreement, relationship outcome, AI critique, dan reflection.
+**Performance:** rapat keputusan SOP Rak Transit, Jumat, 4 Desember 2026, pukul 10.00, ruang Kepala Perpustakaan, 25 menit.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 15](../examples/week-15.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+| Person | Character | State awal | Yang perlu ia dapatkan |
+|---|---|---|---|
+| Bu Rina | Decision maker | Desire, menunggu data | Angka jujur dan risiko untuk memutuskan SOP |
+| Pak Hendra | Operator dan sekutu | Action | Pengakuan bahwa ia ikut menjalankan |
+| Mbak Tia | Operator shift sore | Ragu | Kepastian bahwa SOP tidak menambah pekerjaan |
+| Gawa | Observer (teman sekelas) | — | Lembar observasi rubrik KIPP |
 
-{{< include ../includes/evidence-template.md >}}
+**Rencana:** buka dengan rekap uji coba termasuk batasannya, minta Pak Hendra dan Mbak Tia bercerita dari meja, lalu ajukan satu pilihan keputusan dan biarkan Bu Rina memutuskan.
+
+## Evidence dan decisive adaptation
+
+Rekap yang dibawa: baseline 9 pertanyaan per hari, uji coba satu kereta 5 per hari, uji coba empat kereta 4,8 per hari. Selama uji coba tidak ada buku hilang dari kereta.
+
+> **Saya:** "Angkanya turun di dua putaran uji coba, tapi ini catatan manual dan minggu kemarin ada UTS susulan."
+>
+> **Mbak Tia:** "Turusnya sih gampang. Tapi kalau masuk SOP, catatnya terus-terusan, Bu?"
+
+Rencana saya adalah meminta SOP penuh termasuk pencatatan. Melihat Mbak Tia, saya mengubahnya saat itu juga:
+
+> **Saya:** "Kalau begitu SOP cukup berisi label dan kalimat arahan. Pencatatan turus tidak perlu permanen, cukup satu minggu per semester untuk evaluasi."
+
+Mbak Tia mengangguk. Bu Rina bertanya, "Siapa yang mengingatkan evaluasi tiap semester?" Pak Hendra menjawab, "Saya, Bu, masuk agenda awal semester."
+
+## Outcome
+
+**Keputusan Bu Rina:** label Rak Transit dan kalimat arahan masuk SOP layanan sirkulasi mulai semester depan. Evaluasi satu minggu tiap awal semester menjadi tanggung jawab Pak Hendra. Integrasi status transit ke OPAC belum disetujui, dan Bu Rina akan menanyakannya ke tim IT dulu.
+
+**Relationship outcome:** Bu Rina menyebut Pak Hendra dan Mbak Tia dalam ucapan terima kasihnya, bukan hanya saya. Saya menganggap itu tanda kepemilikan sudah berpindah ke tim perpustakaan.
+
+## Observer feedback dan replay
+
+Gawa: "Adaptasimu ke Mbak Tia paling kuat, kamu langsung motong permintaan sendiri. Tapi di menit awal kamu ngomong terlalu cepat waktu baca angka, Pak Hendra sampai nanya ulang."
+**Replay:** untuk rapat berikutnya, angka akan saya taruh di satu lembar kertas yang dibagikan, tidak dibacakan.
+
+## AI critique dan refleksi
+
+AI hanya dipakai untuk merapikan rekap satu halaman, seperti di W14, dan untuk menyusun skenario simulasi halaman ini. Bagian paling menentukan, yaitu adaptasi ke Mbak Tia, tidak bisa disiapkan AI karena muncul dari wajahnya yang ragu di ruangan.
+
+Dari W06 sampai W15, perubahan terbesar saya ada di cara mendekati target. Saya mulai dengan menawarkan solusi digital yang belum diminta, lalu belajar mendengar operator lebih dulu dan menyerahkan keputusan ke orang yang berwenang.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Peran empat orang dipetakan dengan kebutuhannya |
+| Objective & State | 4 | Desire menjadi keputusan SOP |
+| Repertoire, Language & AI | 3 | Batasan data disampaikan, AI dibatasi |
+| Response & Adaptation | 4 | Pencatatan permanen dipangkas di tempat |
+| Agreement, Action & Relationship | 2 | Pembacaan angka terlalu cepat, butuh pengulangan |
+
+**Total: 16/20 — Kompeten.**

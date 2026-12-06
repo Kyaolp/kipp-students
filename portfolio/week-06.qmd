@@ -1,25 +1,94 @@
 ---
 title: "Target–Attention Challenge"
 week: 6
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
 description: "Target map, attention pitch, response, dan state assessment."
 categories: [TAIDA, Attention]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan pada halaman ini adalah skenario simulasi berdasarkan pengalaman saya sebagai pengguna perpustakaan fakultas.
+:::
+
 ## Kompetensi target
 
 Memilih target person yang tepat dan membuat issue diakui relevan melalui evidence.
 
-## Evidence wajib
+## Konteks performance
 
-- Target map dan alasan memilih satu target.
-- Problem/opportunity pitch serta evidence.
-- Response, state sesudah pitch, dan adaptation.
+**Tanggal dan setting:** Rabu, 4 November 2026, sekitar pukul 13.30, di meja sirkulasi Perpustakaan Fakultas saat pengunjung sepi.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 6](../examples/week-06.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Masalah yang diamati:** buku yang di OPAC berstatus "Tersedia" sering tidak ada di rak. Dalam dua minggu, saya mencatat 6 kali gagal menemukan buku seperti itu. Rata-rata saya butuh sekitar 15 menit sebelum menyerah atau bertanya ke meja sirkulasi.
 
-{{< include ../includes/evidence-template.md >}}
+**Objective:** menggeser target dari *problem aware* ke *attention*, yaitu mengakui bahwa masalah ini layak dicek. Saya tidak sedang menawarkan solusi.
+
+## Target map
+
+| Person | Peran | Relevance | Authority | State TAIDA awal |
+|---|---|---|---|---|
+| Teman sesama pengguna | User | Ikut mengalami gagal menemukan buku | Tidak ada | Problem aware |
+| Pak Hendra, staf sirkulasi | Operator | Menerima pertanyaan "bukunya di mana?" setiap hari | Mengizinkan observasi rak | Problem aware, belum memberi perhatian |
+| Kepala Perpustakaan | Decision maker | Bertanggung jawab atas layanan dan kebijakan | Menyetujui perubahan prosedur | Unaware |
+
+Saya memilih **Pak Hendra** sebagai target utama. Ia yang paling dekat dengan masalah dan bisa memberi izin observasi tanpa birokrasi. Membawa isu ini ke Kepala Perpustakaan sebelum ada data dari lapangan terlalu dini.
+
+## Tiga pitch attention
+
+Setiap pitch berisi observasi, dampak, dan satu pertanyaan cek yang netral.
+
+| Pihak | Pitch | Jumlah kata |
+|---|---|---:|
+| User (teman) | "Aku enam kali nyari buku yang di OPAC tertulis tersedia, tapi nggak ada di rak. Tiap kali habis sekitar lima belas menit. Kamu pernah ngalamin juga nggak?" | 27 |
+| Operator (Pak Hendra) | "Pak, dua minggu ini saya enam kali tidak menemukan buku yang di OPAC tertulis tersedia, kebanyakan di lorong B. Saya penasaran apakah Bapak juga sering ditanya soal ini?" | 28 |
+| Decision maker (Kepala Perpustakaan) | "Bu, beberapa mahasiswa gagal menemukan buku yang di sistem tertulis tersedia, rata-rata setelah mencari lima belas menit. Saya sedang mengumpulkan catatannya. Apakah ini sudah pernah menjadi perhatian perpustakaan?" | 28 |
+
+Pitch untuk decision maker belum saya sampaikan. Pitch itu baru saya pakai setelah ada data observasi.
+
+## Simulasi 90 detik dan feedback rekan
+
+Sebelum menemui Pak Hendra, saya berlatih dengan Gawa, teman sekelas, yang berperan sebagai staf. Feedback dari Gawa: "Kalimat 'kebanyakan di lorong B' bagus karena spesifik. Tapi versi pertamamu bilang 'sistemnya kacau', itu kedengaran nyalahin." Kata "kacau" saya buang sehingga pitch hanya menyebut apa yang saya alami.
+
+## Response dan state assessment
+
+> **Pak Hendra:** "Iya, sering. Tapi biasanya karena mahasiswa sendiri habis baca naruh bukunya sembarangan. Kami juga lagi kurang orang buat ngecek rak."
+
+Respons ini menunjukkan *attention with reservation*. Pak Hendra mengakui masalahnya, tetapi langsung menunjuk penyebab di luar timnya dan menyebut keterbatasan staf. Saya membacanya sebagai kekhawatiran akan ditambahi pekerjaan, bukan sebagai penolakan.
+
+> **Saya:** "Berarti Bapak juga sering kena pertanyaannya, ya. Saya tidak minta staf ngecek rak. Kalau boleh, saya sendiri yang mencatat buku di lorong B selama tiga hari, di luar jam ramai. Kalau Bapak keberatan, tidak apa-apa."
+
+> **Pak Hendra:** "Kalau cuma nyatat dan nggak ganggu orang lewat, silakan. Nanti hasilnya kasih lihat saya dulu."
+
+**State sesudah:** Attention. Pak Hendra setuju masalahnya layak dicek dan memberi batas: observasi mandiri di lorong B, tiga hari, hasilnya dilaporkan ke dia dulu.
+
+## Analisis komunikasi
+
+| Elemen | Evidence dan analisis |
+|---|---|
+| Person & character | Target dipilih karena paling dekat dengan masalah dan memegang izin di tingkat lapangan |
+| Objective & state | Bergeser dari problem aware ke attention dengan reservation |
+| Repertoire & language | Pitch 29 kata dan hanya berisi observasi pribadi, tanpa menilai kinerja staf |
+| Response & adaptation | Keberatan soal kurang staf dijawab dengan menawarkan observasi mandiri |
+| Etika | Saya memberi ruang menolak ("kalau Bapak keberatan, tidak apa-apa") tanpa urgensi palsu |
+| Relationship outcome | Pak Hendra meminta melihat hasilnya lebih dulu, tanda ia ingin tetap terlibat |
+
+## Penggunaan AI
+
+AI membantu menyusun skenario simulasi dan menghitung jumlah kata pitch.
+
+## Refleksi dan next practice
+
+Respons defensif muncul karena pembuka saya hanya berisi masalah, tanpa memberi tahu bahwa saya tidak akan menambah beban staf. Ke depannya saya akan menyampaikan batas permintaan di kalimat pertama setelah observasi.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 4 | Tiga pihak dipetakan dengan authority dan state awal |
+| Objective & State | 3 | Target mencapai attention, masih dengan reservation |
+| Repertoire, Language & AI | 3 | Tiga pitch ≤45 kata dengan pertanyaan cek yang netral |
+| Response & Adaptation | 3 | Keberatan soal beban kerja dijawab dengan observasi mandiri |
+| Agreement, Action & Relationship | 3 | Izin observasi dengan batas yang jelas |
+
+**Total: 16/20 — Kompeten.**

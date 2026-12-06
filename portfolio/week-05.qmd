@@ -1,25 +1,68 @@
 ---
 title: "Professional Discovery Interview"
 week: 5
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15"
 assessor_score: "—"
 description: "Discovery menuju shared problem statement."
 categories: [Professional, Discovery]
 ---
 
+::: {.callout-note title="Status evidence"}
+Wawancara pada halaman ini adalah skenario simulasi.
+:::
+
 ## Kompetensi target
 
 Mendengar sebelum proposing dan membangun shared problem statement dengan person.
 
-## Evidence wajib
+## Konteks
 
-- Initial assumption dan pertanyaan discovery.
-- Transcript/paraphrase serta problem impact dan constraint.
-- Shared problem statement yang dikonfirmasi partner.
+**Partner:** Bu Sari, pemilik warung fotokopi dan print di dekat kos.
+**Setting:** Kamis, 12 November 2026, pukul 14.00, saat warung sepi.
+**Objective:** memahami masalah antrean print saat jam ramai sebelum mengusulkan apa pun.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 5](../examples/week-05.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Initial assumption
 
-{{< include ../includes/evidence-template.md >}}
+Saya berasumsi masalahnya ada pada mahasiswa yang mengirim file lewat WhatsApp sehingga Bu Sari kewalahan mencari file. Solusi di kepala saya: form upload online. Asumsi ini sengaja tidak saya sampaikan selama wawancara.
+
+## Pertanyaan discovery dan paraphrase
+
+| Pertanyaan | Jawaban (ringkas) | Paraphrase saya |
+|---|---|---|
+| "Kapan paling repot, Bu?" | Jam 07.00–08.00 dan menjelang deadline tugas, bisa 20–30 orang antre. | "Jadi puncaknya pagi dan malam deadline, ya." |
+| "Bagian mana yang paling makan waktu?" | Bukan cari file, tapi mahasiswa yang belum tahu mau print berapa lembar, bolak-balik atau tidak, lalu baru memutuskan di depan meja. | "Yang lama justru proses tanya-jawab setting print-nya." |
+| "Biasanya akibatnya apa?" | Antrean memanjang, ada yang batal dan pergi, kadang salah print sehingga kertas terbuang. | "Ibu kehilangan pembeli dan kertas." |
+| "Pernah coba cara lain?" | Pernah tempel kertas daftar harga, tapi jarang dibaca. | — |
+| "Yang tidak boleh berubah apa?" | Tidak mau pakai aplikasi, HP-nya sudah penuh dan tidak sempat belajar. | "Solusinya harus tanpa aplikasi baru." |
+
+Saat saya menyebut, "Kalau file dikirim lewat WA memang bikin bingung?", Bu Sari menjawab, "Nggak, itu gampang, tinggal saya urutkan." Asumsi awal saya keliru.
+
+## Impact dan constraint
+
+**Impact:** sekitar 5–10 pembeli batal di jam puncak (perkiraan Bu Sari) dan beberapa lembar salah print per hari.
+**Constraint:** tanpa aplikasi baru, biaya sangat kecil, dan tidak menambah pekerjaan saat warung ramai.
+
+## Shared problem statement
+
+> "Di jam ramai, antrean print memanjang karena pembeli baru menentukan setting print (jumlah, warna, bolak-balik) di depan meja. Akibatnya ada pembeli yang batal dan kertas terbuang. Solusinya harus bisa jalan tanpa aplikasi baru dan tanpa menambah pekerjaan Bu Sari."
+
+Saya membacakan kalimat ini ke Bu Sari. Ia mengoreksi satu hal: "Bukan cuma mahasiswa, ada juga anak SMA." Statement saya ubah dari "mahasiswa" menjadi "pembeli". Bu Sari lalu menyatakan rumusan itu sesuai.
+
+## Refleksi
+
+Saya hampir menawarkan form online di menit pertama. Kalau itu terjadi, saya akan menyelesaikan masalah yang tidak dirasakan Bu Sari. Pertanyaan "bagian mana yang paling makan waktu" adalah titik baliknya.
+
+**Penggunaan AI:** AI membantu menyusun daftar pertanyaan discovery awal dan merapikan format tabel.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Menyesuaikan diri sebagai pelanggan yang bertanya, bukan konsultan |
+| Objective & State | 3 | Shared problem statement terbentuk dan dikonfirmasi |
+| Repertoire, Language & AI | 3 | Pertanyaan terbuka tanpa menggiring |
+| Response & Adaptation | 4 | Asumsi awal dibuang setelah jawaban Bu Sari |
+| Agreement, Action & Relationship | 2 | Belum ada tindak lanjut konkret setelah statement disepakati |
+
+**Total: 15/20 — Kompeten.**

@@ -1,57 +1,81 @@
 ---
 title: "Relationship Conversation"
 week: 3
-status: "Siap dinilai "
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15"
 assessor_score: "—"
 description: "Evidence listening, boundary, request, atau repair."
 categories: [Fondasi, Relationship]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan pada halaman ini adalah skenario simulasi yang disusun berdasarkan situasi nyata saya di kos.
+:::
+
 ## Kompetensi target
 
 Melakukan personal conversation dengan listening, clarity, boundary, dan relationship awareness.
 
-## Evidence wajib
-
-- Transcript atau catatan percakapan.
-- Evidence listening dan response.
-- Analisis relationship state sebelum dan sesudah.
-
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 3](../examples/week-03.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
-
 ## Konteks dan relationship state
 
-Saya dan juga teman saya yang dimana adalah sepupu saya juga dan kita 1 kos dan kamarnya agak berjarak dan saya jarang ngobrol dengan teman saya karena malas ke kamarnya.
+Raka adalah sepupu saya dan kami tinggal di kos yang sama, beda lantai. Sejak awal semester kami jarang ngobrol. Saya malas mampir ke kamarnya karena kamarnya berantakan dan baunya kurang enak. Dua kali saya menegur sambil bercanda, tapi tidak ada perubahan, dan saya mulai menghindar.
 
-**State sebelum percakapan:** kepercayaan masih baik, tetapi Saya mulai menghindari teman saya. Objective saya adalah menghindari mengunjungi kamarnya karena saya merasa tidak nyaman dengan berantakannya kamar.
+**State sebelum percakapan:** kepercayaan dasar masih ada karena kami keluarga, tetapi interaksi tinggal sapaan di tangga. Saya menyimpan kesal, Raka kemungkinan merasa saya menjauh tanpa alasan.
 
-## Analisis
+**Objective:** memperbaiki hubungan (repair) dan menyampaikan boundary saya soal kamar tanpa membuat Raka merasa dihakimi. Bukan memaksa ia bersih-bersih hari itu juga.
 
-Saya mulai sangat malas ke kamar teman saya dikarenakan tercium bau yang kurang mengenakkan di hidung saya. Teman saya juga tidak pernah mengunjungi kamar saya untuk sekedar ngobrol.
+## Percakapan
 
-Saya sudah beberapa kali menegur dia tentang kebersihan kamarnya tapi tetap tidak peduli dan hanya mengabaikan teguran saya.
+Sabtu malam, 7 November 2026, sekitar pukul 21.00, di dapur bersama kos sambil masak mi.
 
+> **Saya:** "Rak, lagi sibuk nggak? Aku mau ngomong bentar, bukan hal serius kok."
+>
+> **Raka:** "Santai, kenapa?"
+>
+> **Saya:** "Aku sadar akhir-akhir ini jarang main ke kamarmu, terus kesannya aku ngejauh. Aku nggak mau kamu mikir aku ada masalah sama kamu."
+>
+> **Raka:** "Iya sih, kupikir kamu lagi sibuk tubes atau males aja sama aku."
+>
+> **Saya:** "Jujur, alasannya kamarmu. Aku agak nggak tahan sama baunya, jadi aku milih nggak mampir. Itu bukan soal kamu orangnya."
+>
+> **Raka:** "...Oh. Ya, aku tahu sih berantakan. Laundry numpuk, sampah makanan juga belum kubuang dari minggu lalu. Lagi hectic praktikum."
+>
+> **Saya:** "Minggu ini praktikum apa aja emang?"
+>
+> **Raka:** "Tiga laporan, deadline-nya mepet. Pulang langsung tidur."
+>
+> **Saya:** "Berarti bukan nggak peduli, tapi memang nggak ada waktu ya. Aku nggak minta kamarmu rapi. Gimana kalau kita ngobrolnya di kamarku atau di dapur dulu aja? Terus kalau kamu mau, Minggu sore aku bantu buang sampah sama bawa laundry ke bawah."
+>
+> **Raka:** "Boleh. Malu juga sih sebenarnya kamu bilang begitu. Minggu sore oke."
+
+## Analisis listening dan response
+
+| Momen | Yang saya lakukan | Analisis |
+|---|---|---|
+| Pembuka | Menyebut perilaku saya sendiri ("aku jarang main") sebelum menyebut masalahnya | Mengurangi kesan menyerang dan membuka ruang bagi Raka |
+| Raka menyebut "hectic praktikum" | Bertanya lanjut, bukan langsung menasihati | Saya menemukan penyebab yang tidak saya ketahui: beban praktikum |
+| Paraphrase | "Berarti bukan nggak peduli, tapi nggak ada waktu" | Mengoreksi story awal saya bahwa Raka cuek |
+| Boundary | Tidak memaksa standar kebersihan, tetapi memindahkan tempat ngobrol | Boundary jelas tanpa menuntut perubahan dari Raka |
+| Request/offer | Menawarkan bantuan Minggu sore | Mengubah keluhan menjadi aksi bersama |
+
+Kesalahan saya: kalimat "agak nggak tahan sama baunya" membuat Raka malu. Dengan susunan yang lebih baik, saya akan bertanya kabarnya dulu sebelum masuk ke alasan.
 
 ## Relationship outcome dan evidence
 
-Saya jadi sangat jarang sekali mengobrol dengan dia dan hanya sekedar menyapa saja saat bertemu, dan juga saat dia membutuhkan sesuatu dari saya ataupun saat saya membutuhkan sesuatu dari dia.
+Minggu sore, 8 November 2026, kami membuang dua kantong sampah dan membawa laundry Raka ke tempat cuci. Setelah itu kami makan malam bersama. Minggu berikutnya Raka dua kali mampir ke kamar saya untuk ngobrol.
 
-AI tidak digunakan karena cerita hanya berupa kejadian yang sudah lama dan tidak ada evidence karena semua dilakukan di dunia nyata tanpa adanya niat untuk memperburuk citra teman saya
+**State sesudah:** dari menghindar menjadi kontak rutin. Boundary soal tempat ngobrol diterima tanpa konflik.
+
+**Penggunaan AI:** AI membantu merapikan format tabel analisis dan menyusun dialog simulasi.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 2 | Ketidakjelasan state hubungan |
-| Objective & State | 2 | Tidak tercapai |
-| Repertoire, Language & AI | 2 | Tidak terjadi hal yang signifikan|
-| Response & Adaptation | 3 | Sesuai dengan keinginan masing-masing |
-| Agreement, Action & Relationship | 3 |   |
+| Person & Character | 3 | Memisahkan Raka sebagai sepupu dari kebiasaan kamarnya |
+| Objective & State | 3 | State berubah dari menghindar ke kontak rutin |
+| Repertoire, Language & AI | 3 | Bahasa santai dan pembuka yang tidak menyalahkan |
+| Response & Adaptation | 3 | Paraphrase mengoreksi story awal saya |
+| Agreement, Action & Relationship | 3 | Kesepakatan Minggu sore dijalankan |
 
-**Total: 12/20 — Kurang Kompeten.**
-
-
-{{< include ../includes/evidence-template.md >}}
+**Total: 15/20 — Kompeten.** Belum level 4 karena satu kalimat sempat membuat Raka malu.

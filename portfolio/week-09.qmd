@@ -1,25 +1,88 @@
 ---
 title: "Desire-State Communication"
 week: 9
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
 description: "Current state, desired state, value, evidence, dan risk."
 categories: [TAIDA, Desire]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan dan data pada halaman ini adalah skenario simulasi.
+:::
+
 ## Kompetensi target
 
 Membangun desired state bersama target dan menghubungkannya dengan solution secara kredibel.
 
-## Evidence wajib
+## Konteks performance
 
-- Current dan desired state milik person.
-- Feature–benefit–value–outcome chain.
-- Risk, evidence threshold, response, dan adaptation.
+**Tanggal dan setting:** Senin, 23 November 2026, pukul 10.00, ruang kerja Kepala Perpustakaan Fakultas. Pak Hendra (staf sirkulasi) ikut hadir.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 9](../examples/week-09.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+**Target:** Bu Rina, Kepala Perpustakaan. Ia baru mendengar uji coba "Rak Transit" dari laporan singkat Pak Hendra.
 
-{{< include ../includes/evidence-template.md >}}
+**Hasil uji coba yang dibawa:** label "Rak Transit" dipasang di satu kereta pengembalian pada 16–20 November. Pak Hendra mencatat pertanyaan "buku tidak ada di rak" dengan turus di kertas samping meja. Rata-ratanya turun dari 9 per hari (minggu 9–13 November) menjadi 5 per hari.
+
+**Objective:** menggeser Bu Rina dari *interest* ("menarik") ke *desire*, yaitu ingin label dipakai di semua kereta pengembalian.
+
+## Current dan desired state
+
+| Unsur jembatan batin | Isi |
+|---|---|
+| Keadaan sekarang | Meja sirkulasi rata-rata menerima 9 pertanyaan "buku hilang" per hari. Bu Rina menerima keluhan lewat kotak saran dan tidak punya data penyebabnya |
+| Keadaan masa depan | Pertanyaan berkurang, staf punya jawaban standar, dan Bu Rina punya angka untuk laporan layanan semester ini |
+| Mekanisme | Kereta sortir diberi label. Mahasiswa diarahkan ke sana dan hanya boleh melihat, pengambilan lewat petugas |
+| Pengorbanan | Cetak 4 label A5 dan satu kalimat arahan untuk tiap staf |
+| Risiko | Penurunan bisa terjadi kebetulan karena minggu uji coba lebih sepi; urutan sortir terganggu kalau aturan "lihat saja" dilanggar |
+
+## Tangga bukti
+
+- **Tingkat 2 (prototipe):** kereta berlabel saya tunjukkan langsung di depan ruang Bu Rina. *Batasan:* hanya satu kereta yang sudah dicoba.
+- **Tingkat 4 (data kecil):** turus 9 → 5 pertanyaan per hari. *Batasan:* hanya satu minggu dibanding satu minggu, dicatat manual, dan jumlah pengunjung tidak dikontrol.
+
+Kedua batasan itu saya sampaikan sebelum Bu Rina bertanya.
+
+## Feature–benefit–value–outcome chain
+
+Label Rak Transit → mahasiswa tahu tempat lain untuk mencari → staf tidak terus diinterupsi dan mahasiswa tidak membuang waktu → layanan sirkulasi lebih tertib dan ada angka untuk laporan semester.
+
+## Percakapan dan response
+
+> **Saya:** "Bu, minggu lalu pertanyaan ke meja soal buku yang tidak ada di rak turun dari sekitar sembilan jadi lima per hari. Tapi ini baru satu minggu dan mungkin minggu itu memang lebih sepi, jadi belum bisa disebut pasti."
+>
+> **Bu Rina:** "Lumayan. Tapi kalau dipasang di semua kereta, siapa yang jaga mahasiswa supaya tidak mengacak-acak?"
+>
+> **Pak Hendra:** "Selama ini aman, Bu. Labelnya tulis 'lihat saja', jadi mereka panggil saya."
+>
+> **Bu Rina:** "Biaya cetaknya dari mana?"
+>
+> **Saya:** "Empat lembar A5 di printer perpustakaan, Bu. Kalau masih jadi masalah, saya yang cetak."
+
+## Keberatan dan respons
+
+| Keberatan | Respons |
+|---|---|
+| Usaha: "Siapa yang jaga kereta?" | Aturan "lihat saja, ambil lewat petugas" sudah teruji seminggu, dan Pak Hendra menjadi saksinya |
+| Biaya | Empat lembar A5, dan saya menawarkan untuk mencetak sendiri |
+| Risiko: hasilnya kebetulan | Usul diuji seminggu lagi di semua kereta dengan cara catat yang sama sebelum dijadikan prosedur tetap |
+
+## Response dan state sesudah
+
+Bu Rina berkata, "Coba di semua kereta seminggu. Kalau angkanya bertahan, nanti saya masukkan ke SOP." Ini sinyal **desire**: ia mulai membayangkan label masuk ke SOP, tetapi masih menunggu bukti tambahan sebelum memutuskan.
+
+## Penggunaan AI
+
+AI membantu menyusun skenario simulasi dan merapikan tabel jembatan batin.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Pak Hendra dilibatkan sebagai saksi operator |
+| Objective & State | 4 | Current/desired state, risiko, dan threshold jelas |
+| Repertoire, Language & AI | 3 | Bukti tingkat 2 dan 4 disampaikan dengan batasannya |
+| Response & Adaptation | 3 | Keberatan biaya dan pengawasan dijawab spesifik |
+| Agreement, Action & Relationship | 3 | Uji coba seminggu di semua kereta disetujui, belum keputusan final |
+
+**Total: 16/20 — Kompeten.**

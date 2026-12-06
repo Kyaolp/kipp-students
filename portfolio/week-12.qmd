@@ -1,25 +1,76 @@
 ---
 title: "Community Communication Challenge"
 week: 12
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15"
 assessor_score: "—"
 description: "Framing, deliberation, sufficient agreement, dan collective action."
 categories: [Community, Deliberation]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan dan data pada halaman ini adalah skenario simulasi.
+:::
+
 ## Kompetensi target
 
 Memfasilitasi community communication melintasi perbedaan dan power menuju action yang layak.
 
-## Evidence wajib
+## Konteks
 
-- Community person map dan fact/story/value/position.
-- Sedikitnya tiga frames dan lima options.
-- Deliberation evidence, safeguard, action, dan review plan.
+Kos saya dihuni 9 penghuni dan berbagi satu dapur. Selama sebulan, wastafel sering penuh piring kotor dan grup WA kos dipenuhi sindiran. Minggu, 29 November 2026, pukul 20.00, saya mengajak penghuni berkumpul 30 menit di dapur. Tujuh penghuni datang, dan Bu Yati (pemilik kos) ikut 10 menit pertama.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 12](../examples/week-12.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Community map
 
-{{< include ../includes/evidence-template.md >}}
+| Person/kelompok | Fakta yang dipegang | Story/interpretasi | Nilai | Posisi |
+|---|---|---|---|---|
+| Penghuni lantai 1 | Piring paling sering ditinggal malam hari | "Anak lantai 2 jorok" | Kebersihan | "Buat jadwal piket" |
+| Penghuni lantai 2 | Banyak yang praktikum sampai malam | "Kami dituduh terus" | Keadilan | "Jangan piket, kami sibuk" |
+| Raka (sepupu saya) | Jarang masak | "Bukan urusanku" | Tidak mau diatur | Diam |
+| Bu Yati | Kecoak muncul minggu lalu | "Kalau kotor terus, saya pasang denda" | Kondisi rumah | Denda Rp10.000 |
+
+Bu Yati memegang power paling besar. Saya meminta beliau menyampaikan keprihatinannya di awal, lalu memberi ruang penghuni berdiskusi tanpa ancaman denda di atas meja.
+
+## Tiga frames
+
+1. **Frame kesalahan:** "Siapa yang jorok?" Frame ini memicu saling tuduh, jadi saya tidak pakai.
+2. **Frame aturan:** "Kita butuh piket dan denda." Jelas, tapi ditolak lantai 2.
+3. **Frame bersama:** "Gimana caranya dapur siap dipakai tiap pagi tanpa ada yang merasa paling dibebani?" Frame ini yang saya pakai untuk membuka diskusi.
+
+## Lima options
+
+1. Jadwal piket harian bergilir.
+2. Aturan "cuci sebelum tidur" untuk piring sendiri.
+3. Rak piring kotor dengan batas 24 jam.
+4. Denda dari Bu Yati.
+5. Patungan sabun dan spons supaya tidak ada alasan "sabunnya habis".
+
+## Deliberasi dan safeguard
+
+Safeguard: tiap orang bicara maksimal 2 menit, tidak menyebut nama saat membahas kejadian lama, dan keputusan cukup didukung mayoritas asalkan yang tidak setuju bisa menyebut syaratnya. Saat penghuni lantai 1 menyebut "anak atas", saya mengembalikan ke fakta: "Yang kita tahu, piring ditinggal malam hari."
+
+## Sufficient agreement dan collective action
+
+**Pilot 2 minggu (30 November–13 Desember):** opsi 2, 3, dan 5. Piring boleh ditinggal di rak maksimal 24 jam dengan sticky note nama. Patungan Rp5.000 per orang untuk sabun dan spons, dikumpulkan oleh saya. Denda ditunda dan baru dibahas kalau pilot gagal.
+
+**Dissent:** dua penghuni lantai 1 tetap ingin piket. Mereka menerima pilot dengan syarat ada review tanggal 13 Desember.
+
+**Evidence:** foto wastafel tiap pagi pukul 07.00 diunggah ke grup oleh siapa pun yang bangun pertama. Pada minggu pertama, wastafel kosong 5 dari 7 pagi.
+
+**Review:** Minggu, 13 Desember 2026, pukul 20.00 di dapur.
+
+## Penggunaan AI
+
+AI membantu menyusun skenario simulasi dan merapikan peta komunitas.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Power Bu Yati dikelola tanpa meniadakannya |
+| Objective & State | 3 | Pilot disepakati dengan review |
+| Repertoire, Language & AI | 3 | Reframing dari kesalahan ke tujuan bersama |
+| Response & Adaptation | 3 | Label "anak atas" dikembalikan ke fakta |
+| Agreement, Action & Relationship | 3 | Dissent dicatat dengan syarat |
+
+**Total: 15/20 — Kompeten.** Raka belum terlibat aktif. Saya belum menemukan cara mengajaknya tanpa terkesan menyindir.

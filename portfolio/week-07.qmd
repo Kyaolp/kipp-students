@@ -1,25 +1,73 @@
 ---
 title: "Problem–Solution Interest Pitch"
 week: 7
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "16"
 assessor_score: "—"
 description: "Problem–solution fit dan signal Interest."
 categories: [TAIDA, Interest]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan pada halaman ini adalah skenario simulasi, lanjutan dari Minggu 6.
+:::
+
 ## Kompetensi target
 
 Menghubungkan solution mechanism dengan problem, benefit, dan value yang relevan.
 
-## Evidence wajib
+## Attention evidence dan problem statement terkonfirmasi
 
-- Attention evidence dan problem–solution link.
-- Interest pitch dengan evidence atau demonstration.
-- Response, state assessment, hidden concern, dan adaptation.
+Observasi mandiri di lorong B berlangsung 4–6 November 2026. Dari 18 buku berstatus "Tersedia" yang tidak ada di rak, 12 ternyata berada di kereta pengembalian yang menunggu disortir. Senin, 9 November, hasilnya saya tunjukkan ke Pak Hendra dan ia mengonfirmasi rumusan berikut:
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 7](../examples/week-07.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+> "Buku yang baru dikembalikan bisa tertahan satu sampai dua hari di kereta sortir. Selama itu OPAC tetap menulis 'Tersedia', sehingga mahasiswa mencari di rak, gagal, lalu bertanya ke meja sirkulasi. Solusinya tidak boleh menambah pekerjaan staf yang sedang kekurangan orang."
 
-{{< include ../includes/evidence-template.md >}}
+## Detoks fitur
+
+Rancangan awal saya punya empat fitur. Yang tidak menempel pada problem statement saya pangkas.
+
+| Fitur | Manfaat langsung | Nilai relasional | Bukti yang diperlukan | Keputusan |
+|---|---|---|---|---|
+| Label "Rak Transit" di kereta pengembalian | Mahasiswa tahu tempat lain untuk mencari | Mahasiswa: tidak buang waktu. Staf: pertanyaan "bukunya di mana" berkurang | Jumlah pertanyaan ke meja sirkulasi selama uji coba | Pertahankan |
+| Kalimat arahan standar untuk staf ("Coba cek Rak Transit") | Staf cukup mengucapkan satu kalimat | Staf: tidak perlu mencari sendiri | Staf memakainya tanpa merasa terbebani | Pertahankan |
+| QR Code + Google Form untuk mencatat buku di kereta | Status transit tercatat online | Hanya berguna kalau staf mau scan setiap kali, padahal staf kekurangan orang | Belum ada; bergantung pada WiFi | Pangkas |
+| Integrasi status "Transit" ke OPAC | Status di sistem akurat | Nilainya besar, tetapi butuh tim IT dan izin kepala perpustakaan | Di luar wewenang target | Pangkas (arsip untuk tahap berikutnya) |
+
+## Pitch dan demonstration
+
+Rabu, 11 November 2026, di meja sirkulasi. Saya membawa satu lembar label contoh yang dicetak di kertas A5.
+
+> "Pak, kemarin kita sepakat masalahnya ada di buku yang tertahan di kereta sortir. Saya mau usul satu hal yang sangat sederhana: kereta ini diberi label 'Rak Transit'. Kalau ada mahasiswa yang tanya buku tidak ada di rak, Bapak cukup bilang 'coba cek Rak Transit'. Tidak perlu input data dan tidak perlu internet. Kekurangannya, OPAC tetap tidak berubah dan mahasiswa masih harus bertanya dulu. Apakah ini layak dicoba di satu kereta selama seminggu?"
+
+Saya menempelkan label contoh itu ke kereta dengan selotip supaya Pak Hendra bisa melihat bentuknya.
+
+## Hidden concern dan adaptation
+
+> **Pak Hendra:** "Labelnya sih gampang. Tapi kalau mahasiswa ngacak-ngacak kereta, nanti buku yang sudah saya urutkan buat disortir jadi berantakan lagi."
+
+Saya sempat mengira keberatannya akan soal beban kerja. Ternyata yang ia khawatirkan adalah urutan sortir yang sudah ia susun. Rancangannya saya ubah:
+
+> **Saya:** "Kalau begitu, mahasiswa cuma boleh melihat punggung buku, tidak boleh mengambil sendiri. Kalau ketemu, mereka minta ke Bapak. Di labelnya bisa ditulis 'Lihat saja, ambil lewat petugas'."
+
+> **Pak Hendra:** "Nah, kalau begitu aman. Coba satu kereta mulai Senin. Jumat kita lihat apakah pertanyaan ke meja berkurang."
+
+**State sesudah:** Interest. Pak Hendra menyetujui uji coba dengan syarat yang ia tentukan sendiri dan menetapkan cara mengukurnya.
+
+## Evidence, AI, dan feedback
+
+- Catatan observasi lorong B, 4–6 November 2026.
+- Desain label A5 "Rak Transit: lihat saja, ambil lewat petugas".
+- Feedback rekan (Gawa) atas draf pitch: versi pertama terlalu banyak membahas QR Code. Setelah detoks, pitch hanya membawa dua fitur.
+- **Penggunaan AI:** AI membantu menyusun skenario simulasi dan merapikan tabel detoks fitur.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Hidden concern soal urutan sortir dikenali |
+| Objective & State | 3 | Target bergeser ke interest dengan uji coba satu kereta |
+| Repertoire, Language & AI | 4 | Detoks memangkas dua fitur, pitch tanpa jargon |
+| Response & Adaptation | 3 | Aturan "lihat saja" ditambahkan dari keberatan target |
+| Agreement, Action & Relationship | 3 | Uji coba dan ukurannya ditetapkan oleh target |
+
+**Total: 16/20 — Kompeten.** Batas solusi (OPAC tetap tidak berubah) sudah saya sampaikan sejak awal pitch.

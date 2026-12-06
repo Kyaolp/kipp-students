@@ -1,25 +1,74 @@
 ---
 title: "Multi-Person Negotiation Challenge"
 week: 11
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15"
 assessor_score: "—"
 description: "Stakeholder map, interests, options, trade-offs, dan agreement."
 categories: [Negotiation, Stakeholder]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan dan data pada halaman ini adalah skenario simulasi.
+:::
+
 ## Kompetensi target
 
 Memfasilitasi beberapa person dengan objective, constraint, authority, dan state berbeda.
 
-## Evidence wajib
+## Konteks
 
-- Stakeholder person map dan multi-state TAIDA.
-- Position–interest analysis, common ground, dan options.
-- Negotiation evidence, agreement/dissent, dan relationship review.
+Kamis, 26 November 2026, pukul 19.30, Discord call kelompok tubes PBO (4 orang) selama 40 menit. Masalahnya: demo ke asisten dijadwalkan Senin, tetapi fitur multiplayer belum selesai dan kelompok terbelah antara "potong fitur" dan "begadang sampai jadi". Saya bertugas sebagai fasilitator.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 11](../examples/week-11.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Stakeholder dan multi-state map
 
-{{< include ../includes/evidence-template.md >}}
+| Person | Posisi | Kepentingan | Authority | State TAIDA |
+|---|---|---|---|---|
+| Raihan (pengerjaan multiplayer) | "Kasih aku waktu sampai Minggu malam." | Tidak mau kerjanya dibuang | Tahu kondisi kode | Desire, tapi capek |
+| Nadhif (ketua) | "Potong saja, yang penting demo aman." | Nilai kelompok dan tidak malu saat demo | Keputusan akhir kelompok | Action ingin cepat |
+| Bima (integrasi dan testing) | Diam di awal | Takut menanggung bug di menit terakhir | Menentukan build final | Attention |
+| Saya (CLI dan map) | Netral | Bagian saya sudah selesai | Fasilitator | — |
+
+## Kepentingan tersembunyi
+
+Pertanyaan saya ke Bima: "Kalau multiplayer masuk Minggu malam, apa yang paling kamu khawatirkan?" Jawabannya: "Aku yang harus nge-merge jam 2 pagi terus kalau rusak, aku yang disalahin." Kekhawatiran ini belum pernah diucapkan di grup.
+
+## Options tanpa menilai
+
+1. Potong multiplayer sepenuhnya.
+2. Multiplayer masuk jika selesai Minggu 18.00, kalau tidak dipotong.
+3. Demo dengan multiplayer sebagai branch terpisah dan dijelaskan sebagai "work in progress".
+4. Bagi tugas: saya membantu Raihan di bagian input.
+5. Minta asisten memundurkan jadwal demo.
+
+Opsi 5 dibuang karena Nadhif sudah bertanya dan asisten menolak.
+
+## Agreement dan dissent
+
+Kelompok sepakat menggabungkan opsi 2, 3, dan 4:
+
+- Raihan dan saya mengerjakan multiplayer sampai **Minggu 29/11 pukul 18.00**.
+- Kalau test dasar (2 pemain bergerak dan menaruh bom) lulus, Bima merge pukul 19.00. Kalau tidak, multiplayer tetap di branch terpisah dan didemokan terpisah.
+- Merge tidak boleh dilakukan setelah pukul 21.00.
+
+**Dissent:** Nadhif tetap berpendapat opsi 1 lebih aman. Ia menerima kesepakatan dengan syarat build tanpa multiplayer sudah ditag Sabtu malam sebagai cadangan. Syarat itu dimasukkan ke dalam agreement.
+
+## Hasil dan relationship review
+
+Minggu pukul 17.40, test dasar lulus dan Bima merge pukul 19.10. Demo Senin berjalan dengan multiplayer. Di chat grup Bima menulis, "Thanks udah ada batas jam 9, aku bisa tidur." Relasi tetap baik walaupun Nadhif tidak mendapatkan opsi pilihannya.
+
+## Penggunaan AI
+
+AI membantu menyusun skenario simulasi dan merapikan peta stakeholder.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Kepentingan tiap anggota dipetakan |
+| Objective & State | 3 | Agreement tercapai sebelum tenggat |
+| Repertoire, Language & AI | 3 | Pertanyaan terbuka memunculkan kekhawatiran Bima |
+| Response & Adaptation | 3 | Dissent Nadhif diakomodasi lewat build cadangan |
+| Agreement, Action & Relationship | 3 | Jam batas merge membuat agreement bisa diperiksa |
+
+**Total: 15/20 — Kompeten.** Sebagai fasilitator, saya terlambat 15 menit memberi Bima ruang bicara.

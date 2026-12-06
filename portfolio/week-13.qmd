@@ -1,25 +1,65 @@
 ---
 title: "Public Contribution Challenge"
 week: 13
-status: "Belum dimulai"
-self_score: "—"
+status: "Siap dinilai"
+self_score: "15"
 assessor_score: "—"
 description: "Public artifact, evidence, context, response, dan reputation."
 categories: [Public, Contribution]
 ---
 
+::: {.callout-note title="Status evidence"}
+Percakapan dan data pada halaman ini adalah skenario simulasi.
+:::
+
 ## Kompetensi target
 
 Mengomunikasikan core meaning kepada public secara sederhana, benar, dan bertanggung jawab.
 
-## Evidence wajib
+## Public character, target, dan objective
 
-- Public character, target, objective, dan TAIDA map.
-- Public artifact serta sumber evidence.
-- Context-collapse/reputation check, response, dan correction bila diperlukan.
+**Character:** mahasiswa yang ikut uji coba Rak Transit, menulis atas izin Bu Rina untuk akun Instagram perpustakaan fakultas.
+**Target:** mahasiswa pengguna perpustakaan, terutama angkatan baru.
+**Objective:** pembaca paham bahwa "Tersedia" di OPAC belum tentu berarti buku ada di rak, dan tahu harus mencari ke mana.
 
-::: {.callout-tip title="Lihat contoh pengisian"}
-[Buka contoh fiktif Minggu 13](../examples/week-13.qmd) untuk melihat tingkat kekonkretan evidence dan analisis. Jangan menyalin contoh sebagai evidence pribadi.
-:::
+## Core meaning
 
-{{< include ../includes/evidence-template.md >}}
+**Penjelasan asli (jargon):** status ketersediaan pada OPAC diperbarui saat transaksi pengembalian dicatat, bukan saat buku diletakkan kembali ke rak, sehingga terdapat latensi antara status sistem dan lokasi fisik.
+
+**Makna inti yang tidak boleh berubah:** buku yang baru dikembalikan sudah tercatat "Tersedia" sebelum sempat dirapikan ke rak. Selama 1–2 hari, buku itu ada di kereta Rak Transit.
+
+## Empat bahasa publik
+
+**A. Pitch 30 detik (story Instagram, voice-over):**
+"Pernah cari buku yang di OPAC katanya tersedia, tapi raknya kosong? Bukunya kemungkinan baru dikembalikan dan masih di kereta Rak Transit dekat meja sirkulasi. Lihat di sana dulu, lalu minta tolong petugas untuk mengambilkan."
+
+**B. Penjelasan 3 menit:** dipakai saat saya mengisi 3 menit di awal kelas KIPP. Saya memakai analogi paket ojol yang statusnya "sudah sampai" padahal masih di pos satpam.
+
+**C. Ringkasan tulisan (caption, 87 kata):**
+"Status 'Tersedia' di OPAC artinya buku sudah dikembalikan, belum tentu sudah ada di rak. Buku yang baru dikembalikan menunggu disortir di kereta Rak Transit, biasanya 1–2 hari. Kalau buku yang kamu cari tidak ada di rak, cek dulu kereta berlabel Rak Transit di dekat meja sirkulasi. Kamu boleh melihat punggung bukunya, tapi untuk mengambil, panggil petugas supaya urutan sortir tidak berantakan. Sejak label ini dipasang, pertanyaan soal buku hilang di meja sirkulasi berkurang. Masih tidak ketemu? Tanya petugas, karena bisa jadi buku sedang dipakai di ruang baca."
+
+**D. Visual:** carousel 3 slide berisi (1) rak kosong dengan tulisan "Tersedia?", (2) alur kembali → kereta transit → rak, (3) foto kereta berlabel dan aturan "lihat saja".
+
+## Context-collapse dan reputation check
+
+Draf pertama berbunyi "OPAC sering salah". Sebelum diunggah, Pak Hendra membacanya dan berkata, "Nanti dikira sistemnya rusak, padahal memang begitu cara kerjanya." Kalimat itu saya ganti dengan "status belum menunjukkan lokasi". Angka penurunan pertanyaan tidak saya cantumkan karena datanya masih dicatat dan belum ditinjau.
+
+## Response dan correction
+
+Postingan diunggah Rabu, 2 Desember 2026. Salah satu komentar: "Berarti boleh ambil sendiri dari kereta?" Saya membalas dari akun perpustakaan (atas persetujuan Pak Hendra): "Lihat boleh, ambil lewat petugas ya." Karena pertanyaan yang sama muncul dua kali, slide 3 saya perbarui dengan menebalkan aturan itu.
+
+## Penggunaan AI
+
+AI membantu menyusun skenario simulasi dan memeriksa jumlah kata caption.
+
+## Self-assessment
+
+| Dimensi | Skor | Evidence singkat |
+|---|---:|---|
+| Person & Character | 3 | Menulis atas izin dan untuk akun resmi |
+| Objective & State | 3 | Pembaca bertanya hal yang menunjukkan pemahaman |
+| Repertoire, Language & AI | 3 | Empat format mempertahankan makna inti yang sama |
+| Response & Adaptation | 3 | Slide direvisi karena pertanyaan berulang |
+| Agreement, Action & Relationship | 3 | Reputation check oleh Pak Hendra mengubah framing |
+
+**Total: 15/20 — Kompeten.**

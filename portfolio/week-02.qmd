@@ -2,71 +2,74 @@
 title: "Intra-Self Communication Journal"
 week: 2
 status: "Siap dinilai"
-self_score: "16"
+self_score: "15"
 assessor_score: "—"
 description: "Evidence perubahan dari reaction menuju response."
 categories: [Fondasi, Intra-Self]
 ---
 
+::: {.callout-note title="Status evidence"}
+Episode berasal dari pengalaman saya saat menulis karya ilmiah di SMA. Detail jam dan isi pesan tindak lanjut adalah rekonstruksi simulasi.
+:::
+
 ## Kompetensi target
 
 Memisahkan event, fact, story, emotion, internal character, choice, dan action.
 
-## Evidence wajib
-
-- Satu episode komunikasi dengan diri sendiri.
-- Initial story dan sedikitnya dua alternative narratives.
-- Internal agreement dan bukti tindakan berikutnya.
-
-
 ## Episode
 
-**Event:** Guru menyuruh saya untuk mengubah judul karya ilmiah saat bab 1 dan 2 sudah dibuat.
+**Event:** saat bab 1 dan 2 karya ilmiah sudah selesai, guru pembimbing meminta saya mengubah judul.
 
 | Lapisan | Catatan Davin |
 |---|---|
-| Fact | Pengajuan lanjutan ditolak sementara dan guru meminta peninjauan serta penyesuaian judul agar lebih relevan dengan isi bab. |
-| Initial story | "Guru berkata bahwa apa yang saya teliti ini kurang cukup dan membuat kerja keras saya pada bab 1 dan 2 sia-sia begitu saja." |
-| Emotion/body signal | Lelah secara mental, merasa usaha tidak dihargai, muncul dorongan ingin menyerah atau pulang (skor kelelahan 7/10, bahu tegang). |
-| Reactive character | “Defender” yang merasa kesal dan ingin mempertanyakan mengapa baru diberi tahu sekarang saat bab sudah berjalan jauh. |
-| Desired character | "Researcher" yang melihat data secara objektif dan mencari cara memperbaiki judul agar selaras dengan isi penelitian. |
+| Fact | Pengajuan bab 3 ditahan. Guru meminta judul disesuaikan agar lebih relevan dengan isi bab 1 dan 2. Tidak ada nilai yang diberikan dan tidak ada permintaan menulis ulang bab |
+| Initial story | "Guru menganggap penelitian saya tidak cukup, jadi kerja keras di bab 1 dan 2 sia-sia." |
+| Emotion/body signal | Lelah 7/10, kesal 6/10, bahu tegang, ingin langsung pulang |
+| Reactive character | "Defender" yang ingin protes kenapa baru diberi tahu sekarang |
+| Desired character | "Researcher" yang mencari bagian mana yang tidak nyambung |
 
-Initial story melampaui fakta: Mengasumsikan bahwa seluruh pekerjaan bab 1–2 ditolak total dan diri saya gagal, padahal instruksi sebenarnya adalah penyesuaian/penajaman fokus judul.
+Initial story melampaui fakta. Yang diminta adalah judulnya, bukan bab-babnya. "Sia-sia" adalah kesimpulan saya sendiri, bukan kata guru.
 
-## Alternative Narratives
+## Tiga narasi
 
-1. **Peluang Penajaman:** Judul yang direvisi justru membuat arah penelitian menjadi jauh lebih fokus, tajam, dan mudah dikerjakan pada bab-bab berikutnya.
-2. **Standar Kualitas:** Teguran ini adalah bentuk kontrol kualitas dari guru agar penelitian memiliki benang merah yang konsisten antara latar belakang (Bab 1), landasan teori (Bab 2), dan judul karya ilmiah.
+**A. Narasi korban:** "Saya sudah capek-capek, tapi guru seenaknya minta ganti di tengah jalan. Kalau begini terus, percuma saya serius."
 
-Alternative kedua paling objektif karena membantu saya melihat koreksi guru sebagai masukan konstruktif alih-alih serangan personal.
+**B. Narasi analitis:** "Judul saya menyebut 'pengaruh' padahal bab 2 hanya mendeskripsikan, tidak mengukur hubungan. Guru melihat ketidaksesuaian itu. Bab 1 dan 2 tetap bisa dipakai, yang perlu disesuaikan adalah judulnya."
 
-## Internal Conversation & Agreement
+**C. Narasi pertumbuhan:** "Ini pertama kalinya saya belajar bahwa judul adalah janji ke pembaca. Kalau saya bisa menyelaraskannya sekarang, bab 3 dan 4 jadi lebih mudah ditulis."
 
-> **Defender:** "Sudahlah, protes saja atau ikuti seadanya karena malas merombak ulang."  
-> **Researcher:** "Tarik napas. Mari cek kembali bagian mana dari judul dan bab 1-2 yang kurang nyambung, lalu diskusikan opsi perbaikan ke guru."  
-> **Davin:** "Saya akan mengambil jeda 30 menit untuk meredakan emosi, lalu merumuskan 2 opsi alternatif judul baru untuk dikonsultasikan besok."  
+Narasi B paling dekat dengan fakta karena menunjuk bagian dokumen yang bisa dicek. Narasi C saya pakai untuk menjaga motivasi, tetapi saya tidak memakainya untuk menutupi rasa kesal.
 
-**Internal Agreement:** Sebelum menemui guru kembali, saya sepakat untuk membuat matriks perbandingan judul lama dan usulan judul baru yang lebih selaras dengan isi bab 1 dan 2.
+## Internal conversation dan agreement
 
-## Evidence Tindakan
+> **Defender:** "Protes saja, atau ganti seadanya biar cepat."
+> **Researcher:** "Tarik napas. Cek dulu kata mana di judul yang tidak didukung isi bab."
+> **Davin:** "Aku istirahat 30 menit dulu, lalu bikin dua opsi judul dan bawa ke guru besok."
 
-- Catatan revisi poin-poin ketidaksesuaian antara judul dan isi bab.
-- Lembar konsultasi atau tangkapan layar komunikasi dengan guru saat menyetujui judul yang direvisi.
+**Internal agreement:** sebelum pukul 21.00 malam itu, saya membuat tabel perbandingan judul lama dan dua usulan judul baru, lalu mengirim pesan untuk meminta waktu konsultasi.
+
+## Evidence tindakan
+
+- Tabel perbandingan tiga kolom: kata di judul lama, apakah didukung bab 1–2, dan usulan pengganti. Kata "pengaruh" ternyata satu-satunya yang tidak didukung.
+- Pesan ke guru pukul 20.40: "Selamat malam, Bu. Saya sudah membandingkan judul dengan isi bab 1 dan 2, dan menyiapkan dua opsi judul. Apakah besok saya boleh konsultasi saat istirahat?"
+- Esok harinya guru memilih opsi kedua dengan satu kata diganti. Bab 1 dan 2 hanya perlu menyesuaikan dua kalimat di latar belakang.
+
+Respons guru memperbarui story saya. Pekerjaan sebelumnya tidak sia-sia, yang bermasalah hanya satu kata di judul.
 
 ## Feedback, AI, dan refleksi
 
-- **Penggunaan AI:** Saya menggunakan AI untuk membantu menyusun struktur kalimat refleksi agar lebih rapi, objektif, dan terstruktur secara akademis.
-- **Feedback:** Teman saya memberikan masukan agar saya tidak bersikap defensif, melainkan mendengarkan arahan guru dengan kepala dingin.
-- **Refleksi:** Pengalaman ini melatih saya untuk memisahkan antara kritik terhadap pekerjaan (dokumen/judul) dengan harga diri pribadi, sehingga proses perbaikan bisa dilakukan dengan lebih cepat dan tenang.
+- **Feedback:** teman saya mengingatkan agar tidak datang ke guru dalam keadaan defensif. Saran itu yang membuat saya menunda 30 menit.
+- **Penggunaan AI:** AI membantu merapikan struktur kalimat refleksi dan menyusun rekonstruksi detail tindak lanjut.
+- **Next practice:** setiap menerima koreksi, saya akan menulis tiga kolom (fakta, story, pertanyaan berikutnya) sebelum membalas.
 
 ## Self-assessment
 
 | Dimensi | Skor | Evidence singkat |
 |---|---:|---|
-| Person & Character | 4 | Mampu mengenali emosi lelah dan membedakan peran *Defender* vs *Researcher*. |
-| Objective & State | 4 | Mampu memisahkan fakta penolakan judul dari asumsi bahwa karya saya gagal total. |
-| Repertoire, Language & AI | 3 | Menggunakan bahasa reflektif yang baik dan AI secara etis untuk merapikan tulisan. |
-| Response & Adaptation | 3 | Mengubah reaksi awal yang ingin menyerah menjadi tindakan proaktif merevisi judul. |
-| Agreement, Action & Relationship | 2 | Membuat kesepakatan internal untuk berdiskusi ulang dan menyesuaikan arahan guru. |
+| Person & Character | 3 | Defender dan Researcher dibedakan dengan jelas |
+| Objective & State | 3 | Fakta "ganti judul" dipisahkan dari story "sia-sia" |
+| Repertoire, Language & AI | 3 | Tiga narasi dan pesan konsultasi yang tenang |
+| Response & Adaptation | 3 | Respons guru mengubah skala revisi |
+| Agreement, Action & Relationship | 3 | Internal agreement dijalankan sebelum tenggat yang saya buat sendiri |
 
-**Total: 16/20 — Kompeten.**
+**Total: 15/20 — Kompeten.**
