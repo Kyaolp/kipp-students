@@ -4,12 +4,9 @@ title: "Refleksi Individual"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/04-refleksi-individual.qmd)
 
+## Davin Manuel Halim — 18225067
 
-Ulangi untuk setiap anggota atau tautkan halaman refleksi masing-masing.
-
-## [Nama — NIM]
-
-- **Kontribusi:** [Peran, keputusan dan pekerjaan sendiri; tautkan Issue, PR, komentar atau bukti uji].
-- **Komunikasi dan kolaborasi:** [Satu percakapan, review, atau masukan pengguna yang mengubah keputusan Anda].
-- **Integritas AI:** [Bantuan yang dipakai atau ditolak, cara memeriksa, keterbatasan; nyatakan bila tidak digunakan].
-- **Pembelajaran:** [Apa yang berubah dan satu langkah perbaikan yang dapat diperiksa].
+- **Kontribusi:** Peran Case/uji di Tim 12. Saya menjalankan P-P02 v0.2 dengan serah-terima kasus C-P01, mengumpulkan data uji paket tema dari dua penguji di luar tim (U03, U04), lalu menulis bagian 3–5 `showcase-tim-12.md` (commit [f8d10d1](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/f8d10d1) dan [c84a844](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/c84a844), masuk [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28)). Keputusan saya sendiri: menulis "belum dilakukan" dan "tidak tercatat" untuk data yang memang belum ada daripada mengisinya dengan perkiraan. Saya juga mereview C-P01 Tim 11 di PR #35 ([review saya](https://github.com/azral1962/kipp-triune-academic-commons/pull/35#pullrequestreview-6210121938)).
+- **Komunikasi dan kolaborasi:** Draf review PR #35 yang disiapkan ketua menyebut catatan uji Tim 12 di C-P01 sudah usang. Setelah saya cocokkan dengan file aslinya, catatan itu ternyata berasal dari uji saya sendiri dan isinya benar; yang kurang hanya sumbernya. Saya mengubah temuan itu sebelum posting. Di arah sebaliknya, temuan saya bahwa akar penyebab nomor 3 hilang dipakai Tim 01 dalam review PR #28 dan menjadi alasan P-P02 naik ke v0.3.
+- **Integritas AI:** Claude membantu menyusun draf catatan uji dan review, serta menghitung ulang skor dan sensitivitas U03–U04 dengan skrip. Tingkat penguji dan bagian yang membingungkan tidak saya isi dari dugaan; keduanya saya tanyakan langsung ke penguji, dan AI hanya merapikan jawabannya ke tabel. Keterbatasan: data U03–U04 berasal dari ringkasan sesi, bukan transkrip penuh.
+- **Pembelajaran:** Saya belajar bahwa uji yang jujur lebih berguna daripada uji yang terlihat lengkap: satu kegagalan kecil (akar penyebab hilang) justru memicu revisi prompt. Perbaikan yang bisa diperiksa: pada uji berikutnya saya mencatat transkrip penuh beserta bantuan yang saya berikan ke penguji, sehingga kolom "Bantuan" tidak lagi kosong.

@@ -4,11 +4,14 @@ title: "Penugasan dan Kontribusi"
 
 [Indeks](index.qmd) · [Contoh](../../examples/UAS/01-penugasan-kontribusi.qmd)
 
-
-**Tim, tema, periode dan tautan repo resmi:** [Isi].
+**Tim, tema, periode dan tautan repo resmi:** Tim 12, tema 06 AI for Academic Problem Solving (tahap Decide dan Learn), 4–7 Desember 2026, [repo resmi](https://github.com/azral1962/kipp-triune-academic-commons). Seluruh artefak Tim 12 diajukan dalam [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) dari branch `tim-12/06-decision-support` di fork Daffa.
 
 | ID artefak / alur belajar | Kebutuhan pengguna dan bukti discovery | Penulis/peran tiap anggota | Issue dan PR | Status |
 |---|---|---|---|---|
-| [Isi] | [Ringkas temuan minimal 3 calon pengguna per tim] | [Isi] | [Tautkan] | [Isi status dan kendala] |
+| K-P02 (06.01.02) Alternatif solusi, keputusan, dan evaluasi nilai | Mahasiswa cenderung memakai solusi pertama atau meminta AI memilihkan. Discovery memakai kasus C-P01 Tim 11 (R01–R03, kasus ilustrasi) dan uji pengguna U05. | Akmal (Knowledge) | [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) | Draf, direview Tim 01, revisi masuk 6 Des |
+| S-P02 (06.02.02) Decision matrix, simulasi, dan risiko | Mahasiswa perlu cara memberi bobot sebelum skor dan menguji sensitivitas. Dicek ulang reviewer Tim 01 di spreadsheet. | Owen (Skill) | [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) | Draf, review Tim 01 sudah ditanggapi |
+| P-P02 (06.03.02) Solution Critic and Decision Support | Penguji U02 (Tim 11) dan U04 meminta "pilihkan saja"; prompt harus menolak memilih tetapi tetap membantu. Diuji dengan U07. | Aqila (Prompt) | [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) | v0.3 setelah review Tim 01 |
+| Uji tahap Decide dan uji paket tema (`showcase-tim-12.md`, bahan C-P01 bagian Kontribusi Tim 12) | Empat pengguna dari luar tim yang diuji Tim 12 (U03, U04 oleh saya; U05 oleh Akmal; U07 oleh Aqila). Temuan U03–U04: tenggat menumpuk, perkiraan jam meleset, koordinasi kelompok lisan, kurang tidur di minggu tenggat. | **Davin (Case/uji)**: menjalankan P-P02 v0.2 dengan serah-terima C-P01, mengumpulkan data U03–U04, menulis bagian 3–5 showcase | Commit [f8d10d1](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/f8d10d1) dan [c84a844](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons/commit/c84a844); masuk [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) lewat PR #4 dan #5 di fork | Selesai di branch tim; menunggu merge PR #28 |
+| Integrasi, kerangka showcase, Learning Path | Menyatukan Tim 11 dan Tim 12 dalam satu siklus PUDAL. | Daffa (ketua, L/C) | [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28), review [PR #7](https://github.com/azral1962/kipp-triune-academic-commons/pull/7) | Berjalan |
 
-Cantumkan bagian yang Anda kerjakan dan tautkan perubahan yang dapat diperiksa. Status PR dan status review ditulis sesuai kenyataan.
+Bagian yang saya kerjakan: uji penerapan P-P02 v0.2 (5 Des 2026, Gemini), uji paket tema U03–U04, bahan Kontribusi Tim 12 untuk C-P01, dan review [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35) (C-P01 Tim 11). Status PR ditulis sesuai keadaan 7 Desember 2026: PR #28 belum di-merge.

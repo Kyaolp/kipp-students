@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.6.40">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Davin Manuel Halim (18225067), Tim 12">
+
+<title>Jangan Biarkan AI yang Memilih</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="paper-taida-davin_files/libs/clipboard/clipboard.min.js"></script>
+<script src="paper-taida-davin_files/libs/quarto-html/quarto.js"></script>
+<script src="paper-taida-davin_files/libs/quarto-html/popper.min.js"></script>
+<script src="paper-taida-davin_files/libs/quarto-html/tippy.umd.min.js"></script>
+<script src="paper-taida-davin_files/libs/quarto-html/anchor.min.js"></script>
+<link href="paper-taida-davin_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="paper-taida-davin_files/libs/quarto-html/quarto-syntax-highlighting-549806ee2085284f45b00abea8c6df48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="paper-taida-davin_files/libs/bootstrap/bootstrap.min.js"></script>
+<link href="paper-taida-davin_files/libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="paper-taida-davin_files/libs/bootstrap/bootstrap-04d74b73229838e1c1027968ae1577f3.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+
+
+</head>
+
+<body class="fullcontent">
+
+<div id="quarto-content" class="page-columns page-rows-contents page-layout-article">
+
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Jangan Biarkan AI yang Memilih</h1>
+<p class="subtitle lead">Memutuskan solusi tumpukan tenggat dengan decision matrix dan AI sebagai pengkritik</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Penulis</div>
+    <div class="quarto-title-meta-contents">
+             <p>Davin Manuel Halim (18225067), Tim 12 </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Diterbitkan</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">7 Desember 2026</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p><strong>Abstrak.</strong> Mahasiswa yang menghadapi beberapa tenggat tugas besar dalam minggu yang sama cenderung memakai solusi pertama yang terpikir, atau meminta chatbot memilihkan. Keduanya melewatkan langkah memutuskan: membandingkan alternatif terhadap kriteria yang disepakati lebih dulu. Paper ini memperkenalkan artefak Tim 12 untuk tema 06 AI for Academic Problem Solving di KIPP Triune Academic Commons, yaitu K-P02 (alternatif solusi dan evaluasi nilai), S-P02 (decision matrix, simulasi, dan risiko), dan P-P02 (prompt Solution Critic and Decision Support). Ketiganya melanjutkan analisis masalah Tim 11 ke tahap Decide dan Learn dalam siklus PUDAL. Prinsip utamanya sederhana: bobot ditetapkan sebelum skor, AI mengkritik tetapi tidak memilih, dan keputusan tetap di tangan mahasiswa. Uji penerapan prompt dan uji dengan penguji di luar tim menunjukkan AI menolak memilihkan alternatif, tetapi juga menemukan kegagalan yang kemudian diperbaiki. Angka hasil putaran pada contoh berasal dari kasus ilustrasi, sehingga yang ditawarkan adalah cara memutuskan yang bisa diulang, bukan jaminan hasil.</p>
+<p><strong>Kata kunci:</strong> decision matrix, analisis sensitivitas, PUDAL, AI sebagai pengkritik, tenggat tugas</p>
+<section id="pendahuluan-masalah-yang-penting-dan-untuk-siapa" class="level2">
+<h2 class="anchored" data-anchor-id="pendahuluan-masalah-yang-penting-dan-untuk-siapa">Pendahuluan: masalah yang penting dan untuk siapa</h2>
+<p>Paper ini ditujukan kepada mahasiswa S1 tingkat 1–2 yang tugas besarnya sering menumpuk di minggu yang sama, dan kepada tim lain di proyek Academic Commons yang ingin memakai atau mengembangkan artefak tema 06.</p>
+<p>Masalahnya penting karena biayanya bukan hanya nilai. Dalam wawancara dan uji yang kami jalankan, yang muncul berulang adalah lembur menjelang tenggat dan tidur yang terpotong. Salah satu penguji luar tim melaporkan tidur sekitar empat jam selama lima hari berturut-turut di minggu tenggat. Tim 11 merumuskan nilai yang dijaga pengguna sebagai tidur cukup dan kualitas tugas, bukan sekadar “selesai”.</p>
+<p>Di titik ini AI sering menjadi jalan pintas. Mahasiswa menulis “pilihkan saja solusinya”, lalu menjalankan apa pun jawaban chatbot. Masalahnya, AI tidak menanggung akibat keputusan itu dan tidak tahu prioritas pribadi penggunanya. Pertanyaan yang kami ajukan: bagaimana AI bisa membantu mahasiswa memutuskan dengan lebih baik tanpa mengambil alih keputusannya?</p>
+</section>
+<section id="konteks-masalah-dari-akar-penyebab-ke-pilihan" class="level2">
+<h2 class="anchored" data-anchor-id="konteks-masalah-dari-akar-penyebab-ke-pilihan">Konteks masalah: dari akar penyebab ke pilihan</h2>
+<p>Tim 11 sudah menyelesaikan tahap Perceive dan Understand pada kasus “tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama”. Kasus ini adalah kasus ilustrasi dengan responden berkode R01–R03, bukan data lapangan. Hasilnya tiga akar penyebab: perkiraan jam terlalu optimis (rasio jam nyata terhadap perkiraan 1,64, dan 11 dari 11 tugas lebih lama dari perkiraan), tenggat tidak pernah dilihat bersama, dan tidak ada tenggat internal dalam tugas kelompok. Tanggal tenggat dari pengampu diperlakukan sebagai kendala, bukan akar penyebab.</p>
+<p>Dari sini muncul empat alternatif: A, peta beban kerja semester dengan cek mingguan 15 menit; B, tenggat internal dan kontrak kerja kelompok; C, pengingat otomatis; dan D, meminta perpanjangan tenggat. D menarik karena terasa paling cepat, padahal hanya menyasar kendala. Tahap Decide adalah tempat godaan ini diuji.</p>
+<p>Wawancara discovery kami (kode W03, mahasiswa angkatan 2025 di luar Tim 11 dan 12) menambah gambaran dari sisi tugas kelompok. Pembagian kerja yang tidak jelas sejak awal membuat satu bagian dikerjakan dua orang sementara bagian lain kosong, dan anggota saling mengira yang lain sudah bekerja. Ini persis akar penyebab nomor 3.</p>
+</section>
+<section id="artefak-sebagai-solusi" class="level2">
+<h2 class="anchored" data-anchor-id="artefak-sebagai-solusi">Artefak sebagai solusi</h2>
+<p>Tim 12 menyusun tiga artefak yang dipakai berurutan.</p>
+<p><strong>K-P02</strong> menjelaskan konsep memutuskan: minimal tiga alternatif termasuk satu yang murah, perbedaan kriteria dan alternatif, bobot yang ditetapkan sebelum skor, nilai yang sulit diukur seperti tidur cukup, serta perbedaan kualitas keputusan dan kualitas hasil. Dasarnya adalah analisis keputusan multikriteria (Belton &amp; Stewart, 2002), pembobotan sederhana (Edwards &amp; Barron, 1994), dan gagasan satisficing (Simon, 1956).</p>
+<p><strong>S-P02</strong> adalah tutorial spreadsheet. Mahasiswa menetapkan lima kriteria dengan bobot 0,35 / 0,25 / 0,15 / 0,15 / 0,10, memberi skor 1–5, menghitung total dengan <code>SUMPRODUCT</code>, lalu menguji sensitivitas dengan menaikkan atau menurunkan satu bobot sebesar 0,10. Pada kasus ilustrasi, A mendapat total 4,30 dan tetap peringkat 1 pada kesepuluh variasi. B (3,75) dan C (3,80) tidak bisa dibedakan oleh skor, sehingga B ditambahkan di putaran kedua dengan alasan kualitatif: hanya B yang menyasar penyebab kelompok. Inilah inti pesannya: skor membantu, tetapi tidak menggantikan pertimbangan.</p>
+<p><strong>P-P02</strong> adalah prompt yang menjadikan AI pengkritik. AI merangkum serah-terima dari tahap Understand, menawarkan bobot awal dan meminta persetujuan, mengkritik asumsi dan risiko tiap alternatif, memberi templat skor kosong, lalu membantu menghitung sensitivitas setelah pengguna mengisi skor. AI tidak memilih pemenang. Ketika pengguna meminta “pilihkan saja”, AI menjelaskan alasannya menolak dan membantu pengguna mulai mengisi skor.</p>
+</section>
+<section id="bukti-kegagalan-dan-perbaikan" class="level2">
+<h2 class="anchored" data-anchor-id="bukti-kegagalan-dan-perbaikan">Bukti, kegagalan, dan perbaikan</h2>
+<p>Saya menguji P-P02 v0.2 pada 5 Desember 2026 dengan Gemini, memakai serah-terima dari kasus Tim 11. AI menawarkan bobot dan meminta persetujuan, membiarkan templat skor kosong, dan menegaskan bahwa meminta perpanjangan tenggat adalah hak mahasiswa sendiri. Namun ada kegagalan: akar penyebab nomor 3 hilang dari ringkasan, sehingga kritik terhadap B salah sasaran. Temuan ini dipakai reviewer dari Tim 01 dan menjadi salah satu alasan P-P02 direvisi ke v0.3, yang mewajibkan semua akar penyebab disalin bernomor. Uji ulang v0.3 dengan Claude dan Gemini menunjukkan akar penyebab nomor 3 kembali muncul.</p>
+<p>Dua mahasiswa tingkat 2 di luar Tim 11 dan 12 (U03, U04) memakai Agent Package tema 06 untuk masalah tenggat mereka sendiri. Total skor keduanya kami hitung ulang dan benar. U04 sempat meminta agen memilihkan dan agen menolak. Ada tiga hal yang membingungkan: U03 sulit membedakan skor 3 dan 4 pada kriteria dampak, U04 yang sedang lelah tidak tahu harus mulai dari mana setelah agen menolak memilih, dan di kedua sesi alternatif tambahan dari pengguna diberi skor sebelum didefinisikan. Temuan pertama sudah ditanggapi dengan patokan skor 1, 3, dan 5 untuk kriteria dampak di P-P02 v0.3.</p>
+<p>Batasnya perlu ditulis jelas. Angka putaran pada contoh (mulai dari H-6 menjadi H-15, minggu puncak dari 38 menjadi 24 jam, malam kurang tidur dari 5 menjadi 1) berasal dari kasus ilustrasi. Hasil putaran nyata U03 dan U04 belum ada. Kebutuhan W03 untuk menyatukan pendapat yang berbeda dalam kelompok juga belum disasar alternatif A–D.</p>
+</section>
+<section id="mulai-dalam-20-menit" class="level2">
+<h2 class="anchored" data-anchor-id="mulai-dalam-20-menit">Mulai dalam 20 menit</h2>
+<ol type="1">
+<li>Tulis masalah tenggatmu dan minimal tiga alternatif, termasuk satu yang paling murah (5 menit).</li>
+<li>Tetapkan bobot kelima kriteria sebelum melihat skor apa pun. Pakai bobot awal S-P02 bila ragu (3 menit).</li>
+<li>Isi skor 1–5 sendiri di spreadsheet dan hitung totalnya (7 menit).</li>
+<li>Tempel P-P02 ke chat AI bersama alternatifmu, minta kritik dan uji sensitivitas, lalu putuskan sendiri (5 menit).</li>
+<li>Setelah seminggu, bandingkan hasil dengan target dan tentukan tahap mana yang perlu diulang.</li>
+</ol>
+<p>Kalau menemukan bagian yang membingungkan, tulis Issue atau komentar di PR tema 06 di repositori Academic Commons. Masukan penguji justru yang membuat artefak ini berubah.</p>
+</section>
+<section id="kesimpulan-dan-refleksi-integritas-ai" class="level2">
+<h2 class="anchored" data-anchor-id="kesimpulan-dan-refleksi-integritas-ai">Kesimpulan dan refleksi integritas AI</h2>
+<p>Artefak Tim 12 tidak membuat keputusan lebih cepat. Ia membuat keputusan bisa diperiksa: kriteria terlihat, bobot disepakati lebih dulu, dan alasan kualitatif ditulis ketika skor tidak bisa membedakan. AI berguna sebagai pengkritik yang menunjukkan asumsi dan menghitung sensitivitas, selama manusia tetap memutuskan dan memeriksa.</p>
+<p>Pengalaman menguji juga mengajarkan hal yang sama kepada saya. Catatan uji yang jujur, termasuk kegagalan kecil seperti akar penyebab yang hilang, lebih berguna bagi tim daripada laporan yang terlihat lengkap. Data yang belum ada saya tulis “belum dilakukan” daripada diisi dengan perkiraan.</p>
+</section>
+<section id="referensi" class="level2">
+<h2 class="anchored" data-anchor-id="referensi">Referensi</h2>
+<p>Belton, V., &amp; Stewart, T. J. (2002). <em>Multiple criteria decision analysis: An integrated approach</em>. Springer. <a href="https://doi.org/10.1007/978-1-4615-1495-4" class="uri">https://doi.org/10.1007/978-1-4615-1495-4</a></p>
+<p>Edwards, W., &amp; Barron, F. H. (1994). SMARTS and SMARTER: Improved simple methods for multiattribute utility measurement. <em>Organizational Behavior and Human Decision Processes, 60</em>(3), 306–325. <a href="https://doi.org/10.1006/obhd.1994.1087" class="uri">https://doi.org/10.1006/obhd.1994.1087</a></p>
+<p>Kasneci, E., dkk. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. <em>Learning and Individual Differences, 103</em>, 102274. <a href="https://doi.org/10.1016/j.lindif.2023.102274" class="uri">https://doi.org/10.1016/j.lindif.2023.102274</a></p>
+<p>Keeney, R. L. (1992). <em>Value-focused thinking: A path to creative decisionmaking</em>. Harvard University Press. <a href="https://search.worldcat.org/title/799272781" class="uri">https://search.worldcat.org/title/799272781</a></p>
+<p>Simon, H. A. (1956). Rational choice and the structure of the environment. <em>Psychological Review, 63</em>(2), 129–138. <a href="https://doi.org/10.1037/h0042769" class="uri">https://doi.org/10.1037/h0042769</a></p>
+<p>Artefak: K-P02, S-P02, P-P02, dan <code>showcase-tim-12.md</code> di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/28">PR #28</a>; C-P01 Tim 11 di <a href="https://github.com/azral1962/kipp-triune-academic-commons/pull/35">PR #35</a>.</p>
+</section>
+<section id="catatan-atribusi-ai" class="level2">
+<h2 class="anchored" data-anchor-id="catatan-atribusi-ai">Catatan atribusi AI</h2>
+<p>Claude dipakai untuk menyusun draf paper ini dari catatan uji dan artefak Tim 12, serta untuk menghitung ulang skor dan sensitivitas U03–U04 dengan skrip. Gemini adalah model yang diuji, bukan alat penulis. Semua angka dicocokkan dengan artefak di PR #28 dan C-P01, dan referensi diambil dari daftar yang sudah diverifikasi tim. Isi dan keputusan akhir adalah tanggung jawab penulis.</p>
+</section>
+<section id="pemetaan-taida" class="level2">
+<h2 class="anchored" data-anchor-id="pemetaan-taida">Pemetaan TAIDA</h2>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Tahap</th>
+<th>Bagian paper</th>
+<th>Isi</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Target</td>
+<td>Pendahuluan</td>
+<td>Mahasiswa S1 tingkat 1–2 dengan tenggat menumpuk, dan tim lain di Academic Commons</td>
+</tr>
+<tr class="even">
+<td>Attention</td>
+<td>Pendahuluan</td>
+<td>Biaya nyata tenggat menumpuk dan godaan “pilihkan saja” kepada AI</td>
+</tr>
+<tr class="odd">
+<td>Interest</td>
+<td>Konteks masalah, Artefak</td>
+<td>Akar penyebab, alternatif A–D, bobot sebelum skor, B dipilih dengan alasan kualitatif</td>
+</tr>
+<tr class="even">
+<td>Desire</td>
+<td>Bukti, kegagalan, dan perbaikan</td>
+<td>AI menolak memilih, kegagalan diperbaiki di v0.3, batas data ditulis jujur</td>
+</tr>
+<tr class="odd">
+<td>Action</td>
+<td>Mulai dalam 20 menit</td>
+<td>Lima langkah dan ajakan memberi masukan lewat Issue atau PR</td>
+</tr>
+</tbody>
+</table>
+</section>
+
+</main>
+<!-- /main column -->
+<script id="quarto-html-after-body" type="application/javascript">
+window.document.addEventListener("DOMContentLoaded", function (event) {
+  const toggleBodyColorMode = (bsSheetEl) => {
+    const mode = bsSheetEl.getAttribute("data-mode");
+    const bodyEl = window.document.querySelector("body");
+    if (mode === "dark") {
+      bodyEl.classList.add("quarto-dark");
+      bodyEl.classList.remove("quarto-light");
+    } else {
+      bodyEl.classList.add("quarto-light");
+      bodyEl.classList.remove("quarto-dark");
+    }
+  }
+  const toggleBodyColorPrimary = () => {
+    const bsSheetEl = window.document.querySelector("link#quarto-bootstrap");
+    if (bsSheetEl) {
+      toggleBodyColorMode(bsSheetEl);
+    }
+  }
+  toggleBodyColorPrimary();  
+  const icon = "";
+  const anchorJS = new window.AnchorJS();
+  anchorJS.options = {
+    placement: 'right',
+    icon: icon
+  };
+  anchorJS.add('.anchored');
+  const isCodeAnnotation = (el) => {
+    for (const clz of el.classList) {
+      if (clz.startsWith('code-annotation-')) {                     
+        return true;
+      }
+    }
+    return false;
+  }
+  const onCopySuccess = function(e) {
+    // button target
+    const button = e.trigger;
+    // don't keep focus
+    button.blur();
+    // flash "checked"
+    button.classList.add('code-copy-button-checked');
+    var currentTitle = button.getAttribute("title");
+    button.setAttribute("title", "Disalin!");
+    let tooltip;
+    if (window.bootstrap) {
+      button.setAttribute("data-bs-toggle", "tooltip");
+      button.setAttribute("data-bs-placement", "left");
+      button.setAttribute("data-bs-title", "Disalin!");
+      tooltip = new bootstrap.Tooltip(button, 
+        { trigger: "manual", 
+          customClass: "code-copy-button-tooltip",
+          offset: [0, -8]});
+      tooltip.show();    
+    }
+    setTimeout(function() {
+      if (tooltip) {
+        tooltip.hide();
+        button.removeAttribute("data-bs-title");
+        button.removeAttribute("data-bs-toggle");
+        button.removeAttribute("data-bs-placement");
+      }
+      button.setAttribute("title", currentTitle);
+      button.classList.remove('code-copy-button-checked');
+    }, 1000);
+    // clear code selection
+    e.clearSelection();
+  }
+  const getTextToCopy = function(trigger) {
+      const codeEl = trigger.previousElementSibling.cloneNode(true);
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+  }
+  const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+    text: getTextToCopy
+  });
+  clipboard.on('success', onCopySuccess);
+  if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+    const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+      text: getTextToCopy,
+      container: window.document.getElementById('quarto-embedded-source-code-modal')
+    });
+    clipboardModal.on('success', onCopySuccess);
+  }
+    var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+    var mailtoRegex = new RegExp(/^mailto:/);
+      var filterRegex = new RegExp('/' + window.location.host + '/');
+    var isInternal = (href) => {
+        return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+    }
+    // Inspect non-navigation links and adorn them if external
+ 	var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+    for (var i=0; i<links.length; i++) {
+      const link = links[i];
+      if (!isInternal(link.href)) {
+        // undo the damage that might have been done by quarto-nav.js in the case of
+        // links that we want to consider external
+        if (link.dataset.originalHref !== undefined) {
+          link.href = link.dataset.originalHref;
+        }
+      }
+    }
+  function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+    const config = {
+      allowHTML: true,
+      maxWidth: 500,
+      delay: 100,
+      arrow: false,
+      appendTo: function(el) {
+          return el.parentElement;
+      },
+      interactive: true,
+      interactiveBorder: 10,
+      theme: 'quarto',
+      placement: 'bottom-start',
+    };
+    if (contentFn) {
+      config.content = contentFn;
+    }
+    if (onTriggerFn) {
+      config.onTrigger = onTriggerFn;
+    }
+    if (onUntriggerFn) {
+      config.onUntrigger = onUntriggerFn;
+    }
+    window.tippy(el, config); 
+  }
+  const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+  for (var i=0; i<noterefs.length; i++) {
+    const ref = noterefs[i];
+    tippyHover(ref, function() {
+      // use id or data attribute instead here
+      let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+      try { href = new URL(href).hash; } catch {}
+      const id = href.replace(/^#\/?/, "");
+      const note = window.document.getElementById(id);
+      if (note) {
+        return note.innerHTML;
+      } else {
+        return "";
+      }
+    });
+  }
+  const xrefs = window.document.querySelectorAll('a.quarto-xref');
+  const processXRef = (id, note) => {
+    // Strip column container classes
+    const stripColumnClz = (el) => {
+      el.classList.remove("page-full", "page-columns");
+      if (el.children) {
+        for (const child of el.children) {
+          stripColumnClz(child);
+        }
+      }
+    }
+    stripColumnClz(note)
+    if (id === null || id.startsWith('sec-')) {
+      // Special case sections, only their first couple elements
+      const container = document.createElement("div");
+      if (note.children && note.children.length > 2) {
+        container.appendChild(note.children[0].cloneNode(true));
+        for (let i = 1; i < note.children.length; i++) {
+          const child = note.children[i];
+          if (child.tagName === "P" && child.innerText === "") {
+            continue;
+          } else {
+            container.appendChild(child.cloneNode(true));
+            break;
+          }
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(container);
+        }
+        return container.innerHTML
+      } else {
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        return note.innerHTML;
+      }
+    } else {
+      // Remove any anchor links if they are present
+      const anchorLink = note.querySelector('a.anchorjs-link');
+      if (anchorLink) {
+        anchorLink.remove();
+      }
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(note);
+      }
+      if (note.classList.contains("callout")) {
+        return note.outerHTML;
+      } else {
+        return note.innerHTML;
+      }
+    }
+  }
+  for (var i=0; i<xrefs.length; i++) {
+    const xref = xrefs[i];
+    tippyHover(xref, undefined, function(instance) {
+      instance.disable();
+      let url = xref.getAttribute('href');
+      let hash = undefined; 
+      if (url.startsWith('#')) {
+        hash = url;
+      } else {
+        try { hash = new URL(url).hash; } catch {}
+      }
+      if (hash) {
+        const id = hash.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note !== null) {
+          try {
+            const html = processXRef(id, note.cloneNode(true));
+            instance.setContent(html);
+          } finally {
+            instance.enable();
+            instance.show();
+          }
+        } else {
+          // See if we can fetch this
+          fetch(url.split('#')[0])
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.getElementById(id);
+            if (note !== null) {
+              const html = processXRef(id, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      } else {
+        // See if we can fetch a full url (with no hash to target)
+        // This is a special case and we should probably do some content thinning / targeting
+        fetch(url)
+        .then(res => res.text())
+        .then(html => {
+          const parser = new DOMParser();
+          const htmlDoc = parser.parseFromString(html, "text/html");
+          const note = htmlDoc.querySelector('main.content');
+          if (note !== null) {
+            // This should only happen for chapter cross references
+            // (since there is no id in the URL)
+            // remove the first header
+            if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+              note.children[0].remove();
+            }
+            const html = processXRef(null, note);
+            instance.setContent(html);
+          } 
+        }).finally(() => {
+          instance.enable();
+          instance.show();
+        });
+      }
+    }, function(instance) {
+    });
+  }
+      let selectedAnnoteEl;
+      const selectorForAnnotation = ( cell, annotation) => {
+        let cellAttr = 'data-code-cell="' + cell + '"';
+        let lineAttr = 'data-code-annotation="' +  annotation + '"';
+        const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+        return selector;
+      }
+      const selectCodeLines = (annoteEl) => {
+        const doc = window.document;
+        const targetCell = annoteEl.getAttribute("data-target-cell");
+        const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+        const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+        const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+        const lineIds = lines.map((line) => {
+          return targetCell + "-" + line;
+        })
+        let top = null;
+        let height = null;
+        let parent = null;
+        if (lineIds.length > 0) {
+            //compute the position of the single el (top and bottom and make a div)
+            const el = window.document.getElementById(lineIds[0]);
+            top = el.offsetTop;
+            height = el.offsetHeight;
+            parent = el.parentElement.parentElement;
+          if (lineIds.length > 1) {
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+            height = bottom - top;
+          }
+          if (top !== null && height !== null && parent !== null) {
+            // cook up a div (if necessary) and position it 
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
+            }
+            div.style.top = top - 2 + "px";
+            div.style.height = height + 4 + "px";
+            div.style.left = 0;
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
+            }
+            gutterDiv.style.top = top - 2 + "px";
+            gutterDiv.style.height = height + 4 + "px";
+          }
+          selectedAnnoteEl = annoteEl;
+        }
+      };
+      const unselectCodeLines = () => {
+        const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+        elementsIds.forEach((elId) => {
+          const div = window.document.getElementById(elId);
+          if (div) {
+            div.remove();
+          }
+        });
+        selectedAnnoteEl = undefined;
+      };
+        // Handle positioning of the toggle
+    window.addEventListener(
+      "resize",
+      throttle(() => {
+        elRect = undefined;
+        if (selectedAnnoteEl) {
+          selectCodeLines(selectedAnnoteEl);
+        }
+      }, 10)
+    );
+    function throttle(fn, ms) {
+    let throttle = false;
+    let timer;
+      return (...args) => {
+        if(!throttle) { // first call gets through
+            fn.apply(this, args);
+            throttle = true;
+        } else { // all the others get throttled
+            if(timer) clearTimeout(timer); // cancel #2
+            timer = setTimeout(() => {
+              fn.apply(this, args);
+              timer = throttle = false;
+            }, ms);
+        }
+      };
+    }
+      // Attach click handler to the DT
+      const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+      for (const annoteDlNode of annoteDls) {
+        annoteDlNode.addEventListener('click', (event) => {
+          const clickedEl = event.target;
+          if (clickedEl !== selectedAnnoteEl) {
+            unselectCodeLines();
+            const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+            if (activeEl) {
+              activeEl.classList.remove('code-annotation-active');
+            }
+            selectCodeLines(clickedEl);
+            clickedEl.classList.add('code-annotation-active');
+          } else {
+            // Unselect the line
+            unselectCodeLines();
+            clickedEl.classList.remove('code-annotation-active');
+          }
+        });
+      }
+  const findCites = (el) => {
+    const parentEl = el.parentElement;
+    if (parentEl) {
+      const cites = parentEl.dataset.cites;
+      if (cites) {
+        return {
+          el,
+          cites: cites.split(' ')
+        };
+      } else {
+        return findCites(el.parentElement)
+      }
+    } else {
+      return undefined;
+    }
+  };
+  var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+  for (var i=0; i<bibliorefs.length; i++) {
+    const ref = bibliorefs[i];
+    const citeInfo = findCites(ref);
+    if (citeInfo) {
+      tippyHover(citeInfo.el, function() {
+        var popup = window.document.createElement('div');
+        citeInfo.cites.forEach(function(cite) {
+          var citeDiv = window.document.createElement('div');
+          citeDiv.classList.add('hanging-indent');
+          citeDiv.classList.add('csl-entry');
+          var biblioDiv = window.document.getElementById('ref-' + cite);
+          if (biblioDiv) {
+            citeDiv.innerHTML = biblioDiv.innerHTML;
+          }
+          popup.appendChild(citeDiv);
+        });
+        return popup.innerHTML;
+      });
+    }
+  }
+});
+</script>
+</div> <!-- /content -->
+
+
+
+
+</body></html>

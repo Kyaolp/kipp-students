@@ -1,12 +1,10 @@
 ---
 title: "Portfolio UAS — KIPP Triune Academic Commons"
-status: "Belum dimulai"
 ---
 
 Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di repositori Triune. Bagian di bawah adalah pengelompokan bukti portfolio, bukan target karya tambahan.
 
-**Tim, anggota/NIM, tema, repo resmi, periode dan status:** [Isi].
-
+**Tim, anggota/NIM, tema, repo resmi, periode dan status:** Tim 12 — Muhammad Daffa Aprilianto (ketua), Akmal Nararya Hasan, Owen Reyhan Martua Pasaribu, Aqila Zahra Athaya, Davin Manuel Halim (18225067). Tema 06 AI for Academic Problem Solving, tahap Decide dan Learn, bersama Tim 11. Repo resmi: [azral1962/kipp-triune-academic-commons](https://github.com/azral1962/kipp-triune-academic-commons); kerja tim lewat [fork Daffa](https://github.com/DaffaAprilianto-160407/kipp-triune-academic-commons). Periode 4–7 Desember 2026. Status: [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28) terbuka, sudah direview Tim 01 dan sedang direvisi; belum di-merge.
 
 - [Penugasan dan Kontribusi](01-penugasan-kontribusi.qmd)
 - [Review, Uji Pengguna, dan Revisi](02-review-dan-uji.qmd)
@@ -15,10 +13,10 @@ Gunakan indeks ini untuk menghubungkan bukti kontribusi tim dan individual di re
 
 ## Pemeriksaan submisi
 
-- [ ] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
-- [ ] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
+- [x] ID penugasan, Issue, PR dan kontribusi setiap anggota dapat ditelusuri.
+- [x] Review tim lain, uji pengguna, perubahan dan validasi tercatat; status PR akurat.
 - [ ] Bukti showcase dan refleksi seluruh anggota tersedia.
-- [ ] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
+- [x] Assessor dapat membuka tautan; data sensitif tidak dipublikasikan.
 - [ ] Ubah metadata status menjadi **Siap dinilai** dan kirim indeks melalui kanal kelas.
 
 [Panduan UAS](../../lk/lk-UAS/index.qmd) · [Penilaian](../../assessment/uas.qmd)

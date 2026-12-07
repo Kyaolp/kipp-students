@@ -1,0 +1,109 @@
+---
+pagetitle: "Jangan Biarkan AI yang Memilih"
+format:
+  revealjs:
+    slide-number: true
+    transition: none
+lang: id
+mermaid:
+  theme: neutral
+---
+
+## Jangan Biarkan AI yang Memilih {.smaller}
+
+Davin Manuel Halim (18225067) · Tim 12 · Tema 06
+
+```{mermaid}
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart LR
+  A["Sekarang: 4 tenggat seminggu"] --> B["Celah: minta AI pilihkan"]
+  B --> C["Target: memutuskan sendiri dengan alasan"]
+```
+
+- Tugas besar sering jatuh di minggu yang sama
+- Mahasiswa memakai solusi pertama atau minta "pilihkan saja"
+- Target: mahasiswa S1 tingkat 1–2 dan tim Academic Commons
+
+::: {.notes}
+Bayangkan empat tugas besar jatuh di minggu yang sama. Yang biasanya terjadi, kita panik, lalu memakai solusi pertama yang terpikir, atau mengetik ke chatbot "pilihkan saja solusinya". Masalahnya, AI tidak menanggung akibat keputusan itu dan tidak tahu apa yang paling kita jaga. Dalam kasus tema 06, yang dijaga pengguna adalah tidur cukup dan kualitas tugas, bukan sekadar selesai. Salah satu penguji kami bahkan melaporkan tidur sekitar empat jam selama lima hari di minggu tenggat. Jadi target presentasi ini adalah mahasiswa S1 tingkat satu dan dua, serta tim lain di Academic Commons. Setelah lima menit ini, saya ingin Anda bisa memilih solusi dengan decision matrix dan tetap memutuskan sendiri, dengan AI sebagai pengkritik, bukan pemilih. Tim 11 sudah menemukan akar penyebabnya. Tim 12 melanjutkan ke tahap memutuskan.
+:::
+
+## Masalah akademik: memilih tanpa kriteria {.smaller}
+
+```{mermaid}
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart TD
+  M["Tiga akar penyebab dari Tim 11"] --> X["AI sembarangan: pilihkan saja"]
+  M --> Y["Jalur Triune: bobot dulu, lalu skor"]
+  X --> X1["Keputusan tidak bisa diperiksa"]
+  Y --> Y1["Kritik AI, keputusan manusia"]
+```
+
+- Akar penyebab: perkiraan jam optimis, tenggat tersebar, tanpa tenggat kelompok
+- Alternatif D, minta perpanjangan, hanya menyasar kendala
+- Risiko AI: memilih tanpa tahu prioritas pengguna
+
+::: {.notes}
+Tim 11 menemukan tiga akar penyebab. Pertama, perkiraan jam terlalu optimis: jam nyata rata-rata 1,64 kali perkiraan. Kedua, tenggat tidak pernah dilihat bersama. Ketiga, tugas kelompok tidak punya tenggat internal. Dari situ ada empat alternatif. Yang paling menggoda adalah D, meminta perpanjangan tenggat, padahal D hanya menyasar kendala, bukan akar penyebab. Masalah akademiknya ada di cara memilih. Kalau kita langsung minta AI memilihkan, keputusan itu tidak bisa diperiksa: kita tidak tahu kriterianya, bobotnya, atau asumsinya. Jalur Triune yang kami usulkan berbeda. Kriteria dan bobot disepakati lebih dulu, skor diisi sendiri, lalu AI dipakai untuk mengkritik asumsi dan menghitung sensitivitas. Perlu dicatat, data R01 sampai R03 adalah kasus ilustrasi untuk menunjukkan cara kerja, bukan hasil lapangan. Jadi yang kami tawarkan adalah cara memutuskan.
+:::
+
+## Kontribusi: K-P02, S-P02, P-P02 {.smaller}
+
+```{mermaid}
+sequenceDiagram
+  participant M as Mahasiswa
+  participant S as S-P02 Spreadsheet
+  participant AI as P-P02 AI
+  M->>S: Tetapkan bobot lalu isi skor
+  M->>AI: Minta kritik tiap alternatif
+  AI-->>M: Asumsi, risiko, sensitivitas
+  M->>M: Memutuskan dan mencatat alasan
+```
+
+- K-P02: konsep alternatif, kriteria, bobot sebelum skor
+- S-P02: decision matrix, sensitivitas ±0,10, tabel risiko
+- P-P02: AI mengkritik, menolak memilihkan
+- Contoh: A 4,30 unggul; B dipilih kualitatif
+
+::: {.notes}
+Kontribusi Tim 12 ada tiga artefak yang dipakai berurutan. K-P02 menjelaskan konsepnya: minimal tiga alternatif, bobot ditetapkan sebelum skor, dan nilai yang sulit diukur tetap dihitung. S-P02 mempraktikkannya di spreadsheet. Pada kasus ilustrasi, A, peta beban kerja dengan cek mingguan, mendapat 4,30 dan tetap peringkat satu pada sepuluh variasi sensitivitas. B dan C hanya selisih 0,05, jadi skor tidak bisa membedakan keduanya. B tetap dipilih di putaran kedua karena alasan kualitatif: hanya B yang menyasar masalah tugas kelompok. Lalu P-P02 adalah prompt yang menjadikan AI pengkritik. AI menawarkan bobot dan meminta persetujuan, mengkritik tiap alternatif, memberi templat skor kosong, dan menolak saat diminta memilihkan. Bagian saya adalah menguji prompt ini dan menguji paket tema ke pengguna di luar tim, lalu mencatat hasilnya apa adanya.
+:::
+
+## Bukti, kegagalan, dan batas {.smaller}
+
+```{mermaid}
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart TD
+  U["Uji P-P02 v0.2 dengan Gemini"] --> G["Gagal: akar penyebab 3 hilang"]
+  G --> R["Review Tim 01"]
+  R --> V["P-P02 v0.3: penyebab disalin bernomor"]
+  P["U03 dan U04 di luar tim"] --> T["Skor 3 vs 4 membingungkan"]
+  T --> V
+```
+
+- AI menolak "pilihkan saja" pada uji dan pengguna
+- Kegagalan nyata diperbaiki di v0.3, lolos uji ulang
+- Angka putaran kasus ilustrasi, bukan bukti lapangan
+
+::: {.notes}
+Bukti yang kami punya ada dua. Pertama, uji penerapan P-P02 versi 0.2 dengan Gemini. AI menawarkan bobot dan tidak memilihkan, tetapi gagal di satu hal: akar penyebab nomor tiga hilang dari ringkasan, sehingga kritik terhadap B salah sasaran. Temuan ini dipakai reviewer Tim 01, dan prompt direvisi ke versi 0.3 yang mewajibkan semua akar penyebab disalin bernomor. Uji ulang menunjukkan penyebab itu kembali muncul. Kedua, dua mahasiswa tingkat dua di luar tim mencoba Agent Package untuk masalah mereka sendiri. Satu orang meminta agen memilihkan dan agen menolak. Yang membingungkan: membedakan skor tiga dan empat, dan alternatif tambahan yang diberi skor sebelum didefinisikan. Batasnya jelas: angka putaran adalah kasus ilustrasi, dan hasil nyata para penguji belum ada. Itu kami tulis terang-terangan.
+:::
+
+## Mulai dalam 20 menit {.smaller}
+
+```{mermaid}
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
+flowchart LR
+  A["Buka S-P02 dan P-P02"] --> B["Coba: bobot, lalu skor"]
+  B --> C["Verifikasi: sensitivitas dan kritik AI"]
+  C --> D["Masukan lewat Issue atau PR"]
+```
+
+- Tulis tiga alternatif, satu yang paling murah
+- Tetapkan bobot sebelum melihat skor apa pun
+- Minta AI mengkritik, putuskan sendiri
+- Kirim masukan ke PR tema 06
+
+::: {.notes}
+Ajakan saya sederhana dan bisa dicoba hari ini dalam dua puluh menit. Tulis masalah tenggat Anda dan minimal tiga alternatif, termasuk satu yang paling murah. Tetapkan bobot kelima kriteria sebelum melihat skor; kalau ragu, pakai bobot awal di S-P02. Isi skor sendiri di spreadsheet, lalu tempel P-P02 ke chat AI dan minta kritik serta uji sensitivitas. Keputusan tetap di tangan Anda. Setelah seminggu, bandingkan hasil dengan target dan tentukan tahap mana yang perlu diulang. Kalau ada bagian yang membingungkan, tulis Issue atau komentar di PR tema 06. Masukan penguji yang membuat prompt ini berubah dari versi 0.2 ke 0.3. Peran II, CI, dan AI-nya jelas: Anda yang memutuskan, tim lain yang mereview, dan AI yang mengkritik. Silakan dicoba, dan terima kasih.
+:::

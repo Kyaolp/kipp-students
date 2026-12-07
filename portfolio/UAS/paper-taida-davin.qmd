@@ -1,0 +1,92 @@
+---
+title: "Jangan Biarkan AI yang Memilih"
+subtitle: "Memutuskan solusi tumpukan tenggat dengan decision matrix dan AI sebagai pengkritik"
+author: "Davin Manuel Halim (18225067), Tim 12"
+date: "2026-12-07"
+format:
+  html:
+    toc: false
+lang: id
+---
+
+**Abstrak.** Mahasiswa yang menghadapi beberapa tenggat tugas besar dalam minggu yang sama cenderung memakai solusi pertama yang terpikir, atau meminta chatbot memilihkan. Keduanya melewatkan langkah memutuskan: membandingkan alternatif terhadap kriteria yang disepakati lebih dulu. Paper ini memperkenalkan artefak Tim 12 untuk tema 06 AI for Academic Problem Solving di KIPP Triune Academic Commons, yaitu K-P02 (alternatif solusi dan evaluasi nilai), S-P02 (decision matrix, simulasi, dan risiko), dan P-P02 (prompt Solution Critic and Decision Support). Ketiganya melanjutkan analisis masalah Tim 11 ke tahap Decide dan Learn dalam siklus PUDAL. Prinsip utamanya sederhana: bobot ditetapkan sebelum skor, AI mengkritik tetapi tidak memilih, dan keputusan tetap di tangan mahasiswa. Uji penerapan prompt dan uji dengan penguji di luar tim menunjukkan AI menolak memilihkan alternatif, tetapi juga menemukan kegagalan yang kemudian diperbaiki. Angka hasil putaran pada contoh berasal dari kasus ilustrasi, sehingga yang ditawarkan adalah cara memutuskan yang bisa diulang, bukan jaminan hasil.
+
+**Kata kunci:** decision matrix, analisis sensitivitas, PUDAL, AI sebagai pengkritik, tenggat tugas
+
+## Pendahuluan: masalah yang penting dan untuk siapa
+
+Paper ini ditujukan kepada mahasiswa S1 tingkat 1–2 yang tugas besarnya sering menumpuk di minggu yang sama, dan kepada tim lain di proyek Academic Commons yang ingin memakai atau mengembangkan artefak tema 06.
+
+Masalahnya penting karena biayanya bukan hanya nilai. Dalam wawancara dan uji yang kami jalankan, yang muncul berulang adalah lembur menjelang tenggat dan tidur yang terpotong. Salah satu penguji luar tim melaporkan tidur sekitar empat jam selama lima hari berturut-turut di minggu tenggat. Tim 11 merumuskan nilai yang dijaga pengguna sebagai tidur cukup dan kualitas tugas, bukan sekadar "selesai".
+
+Di titik ini AI sering menjadi jalan pintas. Mahasiswa menulis "pilihkan saja solusinya", lalu menjalankan apa pun jawaban chatbot. Masalahnya, AI tidak menanggung akibat keputusan itu dan tidak tahu prioritas pribadi penggunanya. Pertanyaan yang kami ajukan: bagaimana AI bisa membantu mahasiswa memutuskan dengan lebih baik tanpa mengambil alih keputusannya?
+
+## Konteks masalah: dari akar penyebab ke pilihan
+
+Tim 11 sudah menyelesaikan tahap Perceive dan Understand pada kasus "tumpukan tenggat tugas besar dari beberapa mata kuliah di minggu yang sama". Kasus ini adalah kasus ilustrasi dengan responden berkode R01–R03, bukan data lapangan. Hasilnya tiga akar penyebab: perkiraan jam terlalu optimis (rasio jam nyata terhadap perkiraan 1,64, dan 11 dari 11 tugas lebih lama dari perkiraan), tenggat tidak pernah dilihat bersama, dan tidak ada tenggat internal dalam tugas kelompok. Tanggal tenggat dari pengampu diperlakukan sebagai kendala, bukan akar penyebab.
+
+Dari sini muncul empat alternatif: A, peta beban kerja semester dengan cek mingguan 15 menit; B, tenggat internal dan kontrak kerja kelompok; C, pengingat otomatis; dan D, meminta perpanjangan tenggat. D menarik karena terasa paling cepat, padahal hanya menyasar kendala. Tahap Decide adalah tempat godaan ini diuji.
+
+Wawancara discovery kami (kode W03, mahasiswa angkatan 2025 di luar Tim 11 dan 12) menambah gambaran dari sisi tugas kelompok. Pembagian kerja yang tidak jelas sejak awal membuat satu bagian dikerjakan dua orang sementara bagian lain kosong, dan anggota saling mengira yang lain sudah bekerja. Ini persis akar penyebab nomor 3.
+
+## Artefak sebagai solusi
+
+Tim 12 menyusun tiga artefak yang dipakai berurutan.
+
+**K-P02** menjelaskan konsep memutuskan: minimal tiga alternatif termasuk satu yang murah, perbedaan kriteria dan alternatif, bobot yang ditetapkan sebelum skor, nilai yang sulit diukur seperti tidur cukup, serta perbedaan kualitas keputusan dan kualitas hasil. Dasarnya adalah analisis keputusan multikriteria (Belton & Stewart, 2002), pembobotan sederhana (Edwards & Barron, 1994), dan gagasan satisficing (Simon, 1956).
+
+**S-P02** adalah tutorial spreadsheet. Mahasiswa menetapkan lima kriteria dengan bobot 0,35 / 0,25 / 0,15 / 0,15 / 0,10, memberi skor 1–5, menghitung total dengan `SUMPRODUCT`, lalu menguji sensitivitas dengan menaikkan atau menurunkan satu bobot sebesar 0,10. Pada kasus ilustrasi, A mendapat total 4,30 dan tetap peringkat 1 pada kesepuluh variasi. B (3,75) dan C (3,80) tidak bisa dibedakan oleh skor, sehingga B ditambahkan di putaran kedua dengan alasan kualitatif: hanya B yang menyasar penyebab kelompok. Inilah inti pesannya: skor membantu, tetapi tidak menggantikan pertimbangan.
+
+**P-P02** adalah prompt yang menjadikan AI pengkritik. AI merangkum serah-terima dari tahap Understand, menawarkan bobot awal dan meminta persetujuan, mengkritik asumsi dan risiko tiap alternatif, memberi templat skor kosong, lalu membantu menghitung sensitivitas setelah pengguna mengisi skor. AI tidak memilih pemenang. Ketika pengguna meminta "pilihkan saja", AI menjelaskan alasannya menolak dan membantu pengguna mulai mengisi skor.
+
+## Bukti, kegagalan, dan perbaikan
+
+Saya menguji P-P02 v0.2 pada 5 Desember 2026 dengan Gemini, memakai serah-terima dari kasus Tim 11. AI menawarkan bobot dan meminta persetujuan, membiarkan templat skor kosong, dan menegaskan bahwa meminta perpanjangan tenggat adalah hak mahasiswa sendiri. Namun ada kegagalan: akar penyebab nomor 3 hilang dari ringkasan, sehingga kritik terhadap B salah sasaran. Temuan ini dipakai reviewer dari Tim 01 dan menjadi salah satu alasan P-P02 direvisi ke v0.3, yang mewajibkan semua akar penyebab disalin bernomor. Uji ulang v0.3 dengan Claude dan Gemini menunjukkan akar penyebab nomor 3 kembali muncul.
+
+Dua mahasiswa tingkat 2 di luar Tim 11 dan 12 (U03, U04) memakai Agent Package tema 06 untuk masalah tenggat mereka sendiri. Total skor keduanya kami hitung ulang dan benar. U04 sempat meminta agen memilihkan dan agen menolak. Ada tiga hal yang membingungkan: U03 sulit membedakan skor 3 dan 4 pada kriteria dampak, U04 yang sedang lelah tidak tahu harus mulai dari mana setelah agen menolak memilih, dan di kedua sesi alternatif tambahan dari pengguna diberi skor sebelum didefinisikan. Temuan pertama sudah ditanggapi dengan patokan skor 1, 3, dan 5 untuk kriteria dampak di P-P02 v0.3.
+
+Batasnya perlu ditulis jelas. Angka putaran pada contoh (mulai dari H-6 menjadi H-15, minggu puncak dari 38 menjadi 24 jam, malam kurang tidur dari 5 menjadi 1) berasal dari kasus ilustrasi. Hasil putaran nyata U03 dan U04 belum ada. Kebutuhan W03 untuk menyatukan pendapat yang berbeda dalam kelompok juga belum disasar alternatif A–D.
+
+## Mulai dalam 20 menit
+
+1. Tulis masalah tenggatmu dan minimal tiga alternatif, termasuk satu yang paling murah (5 menit).
+2. Tetapkan bobot kelima kriteria sebelum melihat skor apa pun. Pakai bobot awal S-P02 bila ragu (3 menit).
+3. Isi skor 1–5 sendiri di spreadsheet dan hitung totalnya (7 menit).
+4. Tempel P-P02 ke chat AI bersama alternatifmu, minta kritik dan uji sensitivitas, lalu putuskan sendiri (5 menit).
+5. Setelah seminggu, bandingkan hasil dengan target dan tentukan tahap mana yang perlu diulang.
+
+Kalau menemukan bagian yang membingungkan, tulis Issue atau komentar di PR tema 06 di repositori Academic Commons. Masukan penguji justru yang membuat artefak ini berubah.
+
+## Kesimpulan dan refleksi integritas AI
+
+Artefak Tim 12 tidak membuat keputusan lebih cepat. Ia membuat keputusan bisa diperiksa: kriteria terlihat, bobot disepakati lebih dulu, dan alasan kualitatif ditulis ketika skor tidak bisa membedakan. AI berguna sebagai pengkritik yang menunjukkan asumsi dan menghitung sensitivitas, selama manusia tetap memutuskan dan memeriksa.
+
+Pengalaman menguji juga mengajarkan hal yang sama kepada saya. Catatan uji yang jujur, termasuk kegagalan kecil seperti akar penyebab yang hilang, lebih berguna bagi tim daripada laporan yang terlihat lengkap. Data yang belum ada saya tulis "belum dilakukan" daripada diisi dengan perkiraan.
+
+## Referensi
+
+Belton, V., & Stewart, T. J. (2002). *Multiple criteria decision analysis: An integrated approach*. Springer. <https://doi.org/10.1007/978-1-4615-1495-4>
+
+Edwards, W., & Barron, F. H. (1994). SMARTS and SMARTER: Improved simple methods for multiattribute utility measurement. *Organizational Behavior and Human Decision Processes, 60*(3), 306–325. <https://doi.org/10.1006/obhd.1994.1087>
+
+Kasneci, E., dkk. (2023). ChatGPT for good? On opportunities and challenges of large language models for education. *Learning and Individual Differences, 103*, 102274. <https://doi.org/10.1016/j.lindif.2023.102274>
+
+Keeney, R. L. (1992). *Value-focused thinking: A path to creative decisionmaking*. Harvard University Press. <https://search.worldcat.org/title/799272781>
+
+Simon, H. A. (1956). Rational choice and the structure of the environment. *Psychological Review, 63*(2), 129–138. <https://doi.org/10.1037/h0042769>
+
+Artefak: K-P02, S-P02, P-P02, dan `showcase-tim-12.md` di [PR #28](https://github.com/azral1962/kipp-triune-academic-commons/pull/28); C-P01 Tim 11 di [PR #35](https://github.com/azral1962/kipp-triune-academic-commons/pull/35).
+
+## Catatan atribusi AI
+
+Claude dipakai untuk menyusun draf paper ini dari catatan uji dan artefak Tim 12, serta untuk menghitung ulang skor dan sensitivitas U03–U04 dengan skrip. Gemini adalah model yang diuji, bukan alat penulis. Semua angka dicocokkan dengan artefak di PR #28 dan C-P01, dan referensi diambil dari daftar yang sudah diverifikasi tim. Isi dan keputusan akhir adalah tanggung jawab penulis.
+
+## Pemetaan TAIDA
+
+| Tahap | Bagian paper | Isi |
+|---|---|---|
+| Target | Pendahuluan | Mahasiswa S1 tingkat 1–2 dengan tenggat menumpuk, dan tim lain di Academic Commons |
+| Attention | Pendahuluan | Biaya nyata tenggat menumpuk dan godaan "pilihkan saja" kepada AI |
+| Interest | Konteks masalah, Artefak | Akar penyebab, alternatif A–D, bobot sebelum skor, B dipilih dengan alasan kualitatif |
+| Desire | Bukti, kegagalan, dan perbaikan | AI menolak memilih, kegagalan diperbaiki di v0.3, batas data ditulis jujur |
+| Action | Mulai dalam 20 menit | Lima langkah dan ajakan memberi masukan lewat Issue atau PR |
